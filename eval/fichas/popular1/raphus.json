@@ -1,0 +1,127 @@
+{
+ "taxon_key": "raphus",
+ "en_sentences": 28,
+ "es_sentences": 27,
+ "findings": [
+  {
+   "lang": "both",
+   "severity": "high",
+   "cause": "congeneric-not-conspecific",
+   "en_sentence": "During the 19th century, the Rodrigues solitaire and Réunion solitaire were sometimes classified as the same species as the dodo under different genus names.",
+   "es_sentence": "Durante el siglo XIX, el solitario de Rodrigues y el solitario de Reunión fueron a veces clasificados como la misma especie que el dodo bajo diferentes nombres de género.",
+   "problem": "Source says the solitaires were classified as congeneric (same genus, as Didus/Raphus solitarius), not as the same species; 'same species under different genus names' is self-contradictory.",
+   "correct": "During the 19th century, the Rodrigues and Réunion solitaires were sometimes placed in the dodo's genus (as Didus solitarius or Raphus solitarius).",
+   "checked_in": "enwiki Dodo oldid=1375347989, Taxonomy (F019 quote)"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "mistranslation-cranium",
+   "en_sentence": "The dodo had a robust skull with a hooked bill and a short cranium relative to its jaws.",
+   "es_sentence": "El dodo poseía un cráneo robusto con un pico curvado y un cerebro corto en relación con sus mandíbulas.",
+   "problem": "'cranium' translated as 'cerebro' (brain); the source is about the braincase being short compared with the jaws.",
+   "correct": "El dodo tenía un cráneo robusto, con el pico acabado en gancho y una caja craneal corta en relación con las mandíbulas.",
+   "checked_in": "enwiki Dodo oldid=1375347989, Skeleton (F032 quote)"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "mistranslation-tuft",
+   "en_sentence": "Most historical representations depict the dodo with greyish or brownish plumage and a tuft of curly light feathers on its rear.",
+   "es_sentence": "La mayoría de las representaciones históricas muestran al dodo con plumaje grisáceo o pardusco y una pluma de plumas claras y rizadas en su parte trasera.",
+   "problem": "'tuft' rendered as 'una pluma de plumas', which is meaningless.",
+   "correct": "... plumaje grisáceo o pardusco y un penacho de plumas claras y rizadas en la parte trasera.",
+   "checked_in": "enwiki Dodo oldid=1375347989, Description (F022 quote)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "extinction-date-overstated",
+   "en_sentence": "The dodo became extinct in 1662.",
+   "es_sentence": "El dodo se extinguió en 1662.",
+   "problem": "1662 is the last widely accepted sighting (date accepted by IUCN), not an established extinction date; the page itself next gives 1693 (CI 1688–1715) and the source says the date is controversial (eswiki gives 1690).",
+   "correct": "The last widely accepted sighting of the dodo was in 1662; it was probably extinct by about 1700.",
+   "checked_in": "enwiki Dodo oldid=1375347989, Extinction (F082, F086, F087); eswiki taxobox (F109)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "invented-causality",
+   "en_sentence": "A 2023 study noted the dodo's loss negatively impacted native seed dispersal because introduced species handle seeds differently.",
+   "es_sentence": "Un estudio de 2023 señaló que la pérdida del dodo afectó negativamente la dispersión de semillas nativas porque las especies introducidas manejan las semillas de forma diferente.",
+   "problem": "Source says the loss of the dodo and other large-gaped frugivores hurt native seed dispersal, and that introduced species' different seed handling does not restore that function; the sentence makes introduced species the cause.",
+   "correct": "A 2023 study found that losing the dodo and other native fruit-eaters harmed seed dispersal of native plants, and that introduced animals, which handle seeds differently, do not fill that role.",
+   "checked_in": "enwiki Dodo oldid=1375347989, Relationship with tambalacoque/seed dispersal (F069 quote)"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "sentence-missing-in-es",
+   "en_sentence": "The dodo used gizzard stones to digest a diet of fruits and lived in the woods of drier coastal areas of Mauritius.",
+   "es_sentence": "",
+   "problem": "This English sentence (gizzard stones, habitat in dry coastal woods) has no Spanish counterpart; ES has 27 sentences vs 28.",
+   "correct": "Add: El dodo usaba gastrolitos para ayudar a digerir su alimento, que probablemente incluía frutos, y parece que vivía en los bosques de las zonas costeras más secas de Mauricio.",
+   "checked_in": "data/derived/texts/raphus.en.json vs raphus.es.json"
+  },
+  {
+   "lang": "en",
+   "severity": "low",
+   "cause": "overstated-certainty",
+   "en_sentence": "The dodo used gizzard stones to digest a diet of fruits and lived in the woods of drier coastal areas of Mauritius.",
+   "es_sentence": "",
+   "problem": "Source hedges both parts: food 'thought to have included fruits' and habitat 'believed to have been' the dry coastal woods; sentence states a fruit diet and habitat as fact.",
+   "correct": "The dodo used gizzard stones to help digest its food, which probably included fruits, and it is thought to have lived mainly in the woods of Mauritius's drier coastal areas.",
+   "checked_in": "enwiki Dodo oldid=1375347989, introduction (F009 quote)"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "overstated-certainty",
+   "en_sentence": "Fossils from the Mare aux Songes swamp show that dodos likely died trapped in the mud with their lower bodies preserved while their upper bodies were washed away or scavenged.",
+   "es_sentence": "Los fósiles del pantano de Mare aux Songes muestran que los dodos probablemente murieron atrapados en el lodo, con sus cuerpos inferiores conservados mientras que sus partes superiores fueron arrastradas o carroñeadas.",
+   "problem": "Source only says very few skull and wing bones were found, 'possibly' because upper bodies were washed away or scavenged; 'fossils show' overstates it. ES 'cuerpos inferiores' and 'carroñeadas' are calques.",
+   "correct": "Very few skull and wing bones turn up in the Mare aux Songes, possibly because the birds' lower bodies were trapped in the mud while the upper parts were washed away or eaten by scavengers. / ... posiblemente porque la parte inferior del cuerpo quedaba atrapada en el lodo mientras la superior era arrastrada o devorada por carroñeros.",
+   "checked_in": "enwiki Dodo oldid=1375347989, Subfossil remains (F113 quote)"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "source-inconsistent-soft-tissue",
+   "en_sentence": "A dried head is the only remaining soft tissue specimen of the dodo.",
+   "es_sentence": "Una cabeza desecada es el único ejemplar de tejido blando que queda del dodo.",
+   "problem": "The same source later says the only soft-tissue remains are the Oxford head and foot (eswiki: head and legs), so 'the head is the only soft tissue' is inconsistent.",
+   "correct": "The dried head and foot in Oxford are the only remains of the dodo that keep soft tissue.",
+   "checked_in": "enwiki Dodo oldid=1375347989, introduction vs Physical remains (F012, F092); eswiki (F127)"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "translated-proper-name",
+   "en_sentence": "In 2011, a box of dodo bones from the Edwardian era was rediscovered at the Grant Museum, University College London, where they had been stored with crocodile bones.",
+   "es_sentence": "En 2011, una caja de huesos de dodo de la era eduardiana fue redescubierta en el Museo Grant de la Universidad College de Londres, donde habían sido almacenados junto a huesos de cocodrilo.",
+   "problem": "'University College London' is a proper name and should not be half-translated as 'Universidad College de Londres'.",
+   "correct": "... en el Museo Grant del University College de Londres (UCL) ...",
+   "checked_in": "Spanish usage"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "calque",
+   "en_sentence": "The absence of competing mammalian herbivores on the Mascarene Islands allowed the dodo to evolve large size and flightlessness.",
+   "es_sentence": "La ausencia de herbívoros mamíferos competidores en las islas Mascareñas permitió al dodo evolucionar un gran tamaño y la incapacidad de volar.",
+   "problem": "'evolucionar un gran tamaño' calques 'evolve large size'; 'evolucionar' is intransitive in Spanish.",
+   "correct": "... permitió que el dodo alcanzara un gran tamaño y perdiera la capacidad de volar.",
+   "checked_in": "Spanish usage"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "wrong-term",
+   "en_sentence": "The dodo was entirely fearless of humans because it evolved in isolation from significant predators.",
+   "es_sentence": "El dodo era completamente intrépido ante los humanos porque evolucionó de forma aislada de depredadores significativos.",
+   "problem": "'intrépido' means brave/daring, not 'lacking fear of'; 'evolucionó de forma aislada de depredadores' is a calque.",
+   "correct": "El dodo no temía en absoluto a los humanos, como muchos animales que evolucionaron sin grandes depredadores.",
+   "checked_in": "Spanish usage"
+  }
+ ]
+}

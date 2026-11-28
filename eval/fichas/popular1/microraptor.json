@@ -1,0 +1,177 @@
+{
+ "taxon_key": "microraptor",
+ "en_sentences": 25,
+ "es_sentences": 24,
+ "findings": [
+  {
+   "lang": "both",
+   "severity": "high",
+   "cause": "parent-group-inverted",
+   "en_sentence": "Microraptor is the parent group of the subfamily Microraptorinae.",
+   "es_sentence": "Microraptor es el grupo paréntesis de la subfamilia Microraptorinae.",
+   "problem": "PBDB 'Parent group: Microraptorinae' means Microraptor belongs to Microraptorinae, not that it is its parent; the ES 'grupo paréntesis' is also a nonsense translation.",
+   "correct": "Microraptor belongs to (and is the type genus of) the subfamily Microraptorinae. / Microraptor pertenece a la subfamilia Microraptorinae, de la que es el género tipo.",
+   "checked_in": "PBDB citation microraptor:pbdb:1 (F097); own knowledge"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "age-range-wrong",
+   "en_sentence": "Microraptor lived during the Early Cretaceous, specifically the Aptian stage, between 125 and 120 million years ago.",
+   "es_sentence": "Microraptor vivió durante el Cretácico Inferior, específicamente en el piso aptiense, hace entre 125 y 120 millones de años.",
+   "problem": "125-120 Ma is not all Aptian (the Aptian begins about 121.4 Ma; 125 Ma is Barremian, Yixian age); the Jiufotang Formation is about 120 Ma. ES Wikipedia (125-113) and PBDB (121.4-113.2) give other ranges, so the page repeats an inconsistent figure from enwiki.",
+   "correct": "Microraptor lived in the Early Cretaceous, in the Aptian stage, about 120 million years ago (Jiufotang Formation).",
+   "checked_in": "F003, F072, F086, F095; ICS chart 2023; own knowledge"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "missing-sentence",
+   "en_sentence": "",
+   "es_sentence": "Hoy en día sigue siendo el tipo fósil de dinosaurio no aviar más abundante encontrado en la Formación Jiufotang.",
+   "problem": "ES drops EN sentence 4 (most abundant non-avian dinosaur in its ecosystem, ~300 specimens), so 'Hoy en día sigue siendo...' continues a claim the Spanish page never made.",
+   "correct": "Add: «Microraptor fue uno de los dinosaurios no aviares más abundantes de su ecosistema, con posiblemente más de 300 ejemplares en colecciones de museos.» and drop 'Hoy en día sigue siendo' → 'Es el dinosaurio no aviar más abundante de la Formación Jiufotang.'",
+   "checked_in": "ES vs EN texts; F009/F077"
+  },
+  {
+   "lang": "en",
+   "severity": "low",
+   "cause": "overstated-certainty",
+   "en_sentence": "Microraptor was one of the most abundant non-avian dinosaurs in its ecosystem, with over 300 fossil specimens found across museums.",
+   "es_sentence": "",
+   "problem": "Source says 'possibly over 300' specimens; the text states it as fact.",
+   "correct": "...with possibly over 300 fossil specimens in various museum collections.",
+   "checked_in": "enwiki intro (F009)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "unintroduced-referent",
+   "en_sentence": "The mammal in a Microraptor specimen's gut had an estimated snout-to-vent length of 80 mm and a mass of 13–43 g.",
+   "es_sentence": "El mamífero presente en el intestino de un ejemplar de Microraptor tenía una longitud hocico-ano estimada de 80 mm y una masa de 13–43 g.",
+   "problem": "'The mammal' in the gut was never introduced; the page never says the type specimen of M. zhaoianus preserved mammal bones (a foot) as stomach contents.",
+   "correct": "In 2010, further preparation of the M. zhaoianus type specimen revealed mammal bones in its gut; the foot belonged to an animal about 80 mm snout-to-vent long weighing 13-43 g.",
+   "checked_in": "F098, F060; enwiki Feeding"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "unintroduced-referent",
+   "en_sentence": "Due to its frequent use and proper description, Microraptor is considered a nomen protectum while Archaeoraptor is a nomen vanum.",
+   "es_sentence": "Debido a su uso frecuente y descripción adecuada, Microraptor se considera un nomen protectum mientras que Archaeoraptor es un nomen vanum.",
+   "problem": "Archaeoraptor appears with no explanation; the page never tells the chimeric 'Archaeoraptor' fossil story, so the nomen protectum/vanum sentence is meaningless to a reader.",
+   "correct": "Introduce first: the first specimen was part of a smuggled chimeric fossil, whose Microraptor tail Storrs Olson named Archaeoraptor liaoningensis before Xu named it Microraptor zhaoianus.",
+   "checked_in": "F011, F012; enwiki Naming controversy"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "overstated-certainty",
+   "en_sentence": "Due to its frequent use and proper description, Microraptor is considered a nomen protectum while Archaeoraptor is a nomen vanum.",
+   "es_sentence": "Debido a su uso frecuente y descripción adecuada, Microraptor se considera un nomen protectum mientras que Archaeoraptor es un nomen vanum.",
+   "problem": "Stated as settled, yet the next section says Archaeoraptor's validity is debated; no ICZN ruling exists (Art. 23.9 reversal of precedence does not apply, because Archaeoraptor was used after 1899), so 'nomen protectum' is an informal view, not a formal status.",
+   "correct": "Because Microraptor is the name in common use, most paleontologists treat Archaeoraptor as an improperly established name and use Microraptor.",
+   "checked_in": "F013, F014, F090, F091; ICZN Art. 23.9; own knowledge"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "unintroduced-referent",
+   "en_sentence": "There is debate regarding whether Storrs L. Olson successfully met all formal requirements to establish Archaeoraptor liaoningensis as a valid taxon.",
+   "es_sentence": "Existe un debate sobre si Storrs L. Olson cumplió con éxito todos los requisitos formales para establecer Archaeoraptor liaoningensis como un taxón válido.",
+   "problem": "Storrs L. Olson is never introduced; the reader doesn't know he is the one who named Archaeoraptor.",
+   "correct": "Add context: Storrs L. Olson, curator of birds at the Smithsonian, named the tail Archaeoraptor liaoningensis in an obscure journal...",
+   "checked_in": "F012; enwiki Naming controversy"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "unintroduced-referent",
+   "en_sentence": "Studies indicate that features distinguishing Cryptovolans are not unique and appear in varying degrees across Microraptor specimens.",
+   "es_sentence": "Los estudios indican que las características que distinguen a Cryptovolans no son únicas y aparecen en distintos grados en los especímenes de Microraptor.",
+   "problem": "Cryptovolans is never introduced; the reader doesn't know it is a genus that Czerkas et al. (2002) named for Microraptor specimens and that is now a synonym.",
+   "correct": "Cryptovolans pauli, named by Czerkas and colleagues in 2002 from Microraptor-like specimens, is now considered a synonym: its distinguishing features vary across Microraptor specimens.",
+   "checked_in": "F016, F019, F071"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "unintroduced-referent",
+   "en_sentence": "Microraptor was one of the smallest non-avian dinosaurs, with the holotype of M. gui measuring 77 cm in length, having a wingspan of 88 to 94 cm, and weighing between 0.5 and 1.4 kg.",
+   "es_sentence": "Microraptor fue uno de los dinosaurios no aviares más pequeños, con el holotipo de M. gui midiendo 77 cm de longitud, una envergadura de 88 a 94 cm y un peso entre 0,5 y 1,4 kg.",
+   "problem": "'M. gui' is used before the page says Microraptor has several named species.",
+   "correct": "Mention the species first, or say 'the holotype of the species M. gui'.",
+   "checked_in": "EN/ES texts; F010"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "outdated-hypothesis",
+   "en_sentence": "Research by Xu and colleagues in 2003 suggested that early dromaeosaurs were likely small, lived in trees, and were capable of gliding.",
+   "es_sentence": "La investigación de Xu y sus colegas en 2003 sugirió que los dromaeosaurídeos primitivos eran probablemente pequeños, vivían en los árboles y eran capaces de planear.",
+   "problem": "Presents Xu et al. 2003's 'basal dromaeosaurs were small arboreal gliders' with no qualification; the same source says later finds of primitive short-armed dromaeosaurids cast doubt on it.",
+   "correct": "...suggested that early dromaeosaurids were small, tree-dwelling gliders, although later discoveries of more primitive dromaeosaurids with short forelimbs have cast doubt on this.",
+   "checked_in": "F047; enwiki Wings and flight"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "garbled-source",
+   "en_sentence": "One Microraptor specimen shows evidence of active primary sequential moulting, a rare fossil behavior similar to that of modern flying birds.",
+   "es_sentence": "Un espécimen de Microraptor muestra evidencia de muda primaria secuencial activa, un comportamiento fósil raro similar al de las aves voladoras modernas.",
+   "problem": "'a rare fossil behavior' garbles the source, which says this is one of the few fossil examples of such moulting among pennaraptorans; ES 'comportamiento fósil raro' is a calque of that garbled wording.",
+   "correct": "...one of the few fossil records of this behavior among pennaraptoran dinosaurs. / ...uno de los pocos registros fósiles de este comportamiento entre los dinosaurios pennaraptores.",
+   "checked_in": "enwiki intro (F008)"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "wrong-term",
+   "en_sentence": "",
+   "es_sentence": "Este pequeño género de terópodos dromaeosaurídeos es conocido por poseer cuatro alas, con largas plumas pennáceas en sus brazos y manos de 10 a 20 cm y en sus patas y pies de 11 a 15 cm.",
+   "problem": "'dromaeosaurídeos' is not a Spanish word; the standard Spanish term is 'dromeosáuridos' (the ES sources use 'dromeosáurido').",
+   "correct": "Este pequeño género de terópodos dromeosáuridos...",
+   "checked_in": "F072, F077, F085 (eswiki); RAE/usage"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "wrong-term",
+   "en_sentence": "",
+   "es_sentence": "La investigación de Xu y sus colegas en 2003 sugirió que los dromaeosaurídeos primitivos eran probablemente pequeños, vivían en los árboles y eran capaces de planear.",
+   "problem": "'dromaeosaurídeos primitivos' uses the same non-Spanish term.",
+   "correct": "...sugirió que los dromeosáuridos primitivos eran probablemente pequeños...",
+   "checked_in": "eswiki usage"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "wrong-term",
+   "en_sentence": "",
+   "es_sentence": "Los experimentos en túnel de viento sugieren que Microraptor era más eficiente cuando planeaba entre elevaciones bajas, manteniendo un alto sustentáculo a cambio de una alta resistencia.",
+   "problem": "'un alto sustentáculo' is a wrong term (sustentáculo = a physical support); the aerodynamic term is 'sustentación' / 'coeficiente de sustentación'.",
+   "correct": "...manteniendo un alto coeficiente de sustentación a costa de una gran resistencia aerodinámica.",
+   "checked_in": "F038; aerodynamics terminology"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "grammar",
+   "en_sentence": "",
+   "es_sentence": "Un estudio de 2011 de Jingmai O'Connor y sus coautores describió un espécimen de Microraptor gui que contenía huesos de un ave enantiornitina arbórea, incluyendo una ala parcial y los pies.",
+   "problem": "'una ala parcial' should be 'un ala parcial' (feminine noun starting with a stressed a).",
+   "correct": "...incluyendo un ala parcial y los pies.",
+   "checked_in": "RAE grammar"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "calque",
+   "en_sentence": "",
+   "es_sentence": "Los investigadores hipotetizaron originalmente que Microraptor era un planeador arbóreo porque sus alas traseras habrían dificultado la carrera por tierra.",
+   "problem": "'hipotetizaron' is an anglicism; in Spanish you say 'plantearon la hipótesis'.",
+   "correct": "Los investigadores plantearon originalmente que Microraptor era un planeador arbóreo...",
+   "checked_in": "RAE (hipotetizar not in DLE)"
+  }
+ ]
+}

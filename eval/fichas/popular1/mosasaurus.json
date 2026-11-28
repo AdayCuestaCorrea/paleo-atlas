@@ -1,0 +1,177 @@
+{
+ "taxon_key": "mosasaurus",
+ "en_sentences": 30,
+ "es_sentences": 29,
+ "findings": [
+  {
+   "lang": "es",
+   "severity": "high",
+   "cause": "pygal-as-sacral",
+   "en_sentence": "A nearly complete skeleton (SDSM 452) possessed seven cervical vertebrae, thirty-eight dorsal vertebrae, eight pygal vertebrae, and sixty-eight caudal vertebrae.",
+   "es_sentence": "Un esqueleto casi completo (SDSM 452) poseía siete vértebras cervicales, treinta y ocho dorsales, ocho sacras y sesenta y ocho caudales.",
+   "problem": "'Pygal' vertebrae (front tail vertebrae lacking haemal arches) mistranslated as 'sacras'; mosasaurs have no sacral vertebrae in this count.",
+   "correct": "ocho vértebras pigales (caudales anteriores sin arcos hemales)",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Postcranial skeleton)"
+  },
+  {
+   "lang": "es",
+   "severity": "high",
+   "cause": "chalk-as-gypsum",
+   "en_sentence": "The first fossils of Mosasaurus were discovered as skulls in a chalk quarry near Maastricht, Netherlands, in the late 18th century, with the first known fossil, a skull discovered in 1764, initially misidentified as a whale.",
+   "es_sentence": "Los primeros fósiles de Mosasaurus se descubrieron como cráneos en una cantera de yeso cerca de Maastricht, Países Bajos, a finales del siglo XVIII, siendo el primer fósil conocido, un cráneo hallado en 1764, inicialmente identificado erróneamente como una ballena.",
+   "problem": "'Chalk quarry' translated as 'cantera de yeso' (gypsum); the Maastricht beds are chalk (creta).",
+   "correct": "una cantera de creta cerca de Maastricht",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Discovery and identification)"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "missing-opening-sentence",
+   "en_sentence": "Mosasaurus was a derived mosasaur characterized by advanced evolutionary traits, including a conical skull that tapers to a short snout extending slightly beyond the frontmost teeth.",
+   "es_sentence": "Sus dientes estaban especializados para cortar presas y presentaban superficies altamente prismáticas con dos bordes de corte opuestos.",
+   "problem": "The ES description drops the EN opening sentence (derived mosasaur, conical skull) and starts with 'Sus dientes', a possessive with no antecedent; EN/ES content differs.",
+   "correct": "Translate the opening sentence so ES starts by introducing Mosasaurus and its skull.",
+   "checked_in": "data/derived/texts/mosasaurus.es.json vs .en.json"
+  },
+  {
+   "lang": "en",
+   "severity": "medium",
+   "cause": "invented-link",
+   "en_sentence": "Mosasaurus was a derived mosasaur characterized by advanced evolutionary traits, including a conical skull that tapers to a short snout extending slightly beyond the frontmost teeth.",
+   "es_sentence": "",
+   "problem": "The conical skull is presented as one of the 'advanced evolutionary traits' of a derived mosasaur; the source gives a fully aquatic lifestyle as the example, and the skull shape is a separate description.",
+   "correct": "Mosasaurus was a derived mosasaur with advanced traits such as a fully aquatic lifestyle. Its skull was conical, tapering to a short snout...",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Description; Skull)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "size-estimate-misleading",
+   "en_sentence": "Researchers once estimated that the jaw length of M. hoffmanni was one-tenth of its total body length, while another study using a smaller partial jaw estimated the maximum length of M. hoffmanni to be 17.6 meters.",
+   "es_sentence": "Los investigadores estimaron en un momento que la longitud de la mandíbula de M. hoffmanni era una décima parte de su longitud corporal total, mientras que otro estudio que utilizaba una mandíbula parcial más pequeña calculó que la longitud máxima de M. hoffmanni era de 17,6 metros.",
+   "problem": "Presents Lingham-Soliar's (1995) 17.6 m as a plain 'maximum length'; the source notes he misapplied Russell's 1:10 ratio (postcranial vs total length), inflating it ~10%, and the larger Penza jaw gives 17.1 m; the 1:10 ratio itself is unjustified/questioned.",
+   "correct": "Russell (1967) proposed jaw length ≈ 1/10 of body length; with it the largest jaw (Penza) gives about 17 m, an estimate the ratio's critics consider too high.",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Size, incl. footnote)"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "modal-meaning-flip",
+   "en_sentence": "Recent 2024 research suggests that ambush predation may not have been the only hunting strategy for Mosasaurus hoffmanni.",
+   "es_sentence": "Investigaciones recientes de 2024 sugieren que la depredación por emboscada no pudo haber sido la única estrategia de caza del Mosasaurus hoffmanni.",
+   "problem": "'no pudo haber sido la única' means 'could not have been the only' (a firm negation); EN says 'may not have been'.",
+   "correct": "podría no haber sido la única estrategia de caza",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Feeding)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "outdated-debate",
+   "en_sentence": "The taxonomic validity of M. lemonnieri has been the subject of long-standing debate.",
+   "es_sentence": "La validez taxonómica de M. lemonnieri ha sido objeto de un debate de larga data.",
+   "problem": "'has been the subject of long-standing debate' implies the question is open; the cited revision itself says a 2026 revision (Sharpe et al.) reaffirmed its validity with cranial autapomorphies. M. lemonnieri is also never introduced.",
+   "correct": "The validity of M. lemonnieri was long debated, but a 2026 revision confirmed it as a valid species.",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Later discoveries and other species)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "overstated-causality",
+   "en_sentence": "The appearance of Mosasaurus species at 79.5 Ma caused a complete faunal turnover in the Western Interior Seaway, profoundly restructuring marine ecosystems.",
+   "es_sentence": "La aparición de especies de Mosasaurus a los 79,5 millones de años provocó un cambio faunístico completo en el Paso Marino del Interior Occidental, reestructurando profundamente los ecosistemas marinos.",
+   "problem": "'caused a complete faunal turnover' turns a correlation into causation; the source says assemblages suggest a turnover when M. missouriensis and M. conodon appeared, indicating Mosasaurus had a profound impact.",
+   "correct": "A complete faunal turnover coincided with the appearance of M. missouriensis and M. conodon at 79.5 Ma, suggesting Mosasaurus strongly reshaped the ecosystem.",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Paleoecology, Western Interior Seaway)"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "tethys-spelling",
+   "en_sentence": "Mosasaurus lived in the Mediterranean Tethys region, which covered modern-day Europe, Africa, and the Middle East during the Maastrichtian stage.",
+   "es_sentence": "El Mosasaurus vivió en la región del mar de Tethis mediterráneo, que cubría la Europa, África y Oriente Medio actual durante el piso maastrichtiense.",
+   "problem": "Spanish name of the ocean is 'Tetis', not 'Tethis'; also 'la Europa, África y Oriente Medio actual' is ungrammatical.",
+   "correct": "la región del Tetis mediterráneo, que abarcaba las actuales Europa, África y Oriente Medio",
+   "checked_in": "Usual Spanish geology usage"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "tethys-spelling",
+   "en_sentence": "Mosasaurus and Prognathodon were the dominant and ecologically diversified mosasaur taxa throughout the Mediterranean Tethys seaway.",
+   "es_sentence": "El Mosasaurus y el Prognathodon fueron los taxones de mosasaurios dominantes y ecológicamente diversificados a lo largo de todo el paso marino mediterráneo del mar de Tethis.",
+   "problem": "Same misspelling 'Tethis' (should be 'Tetis'); 'paso marino' is a calque of 'seaway' (better 'mar' / 'vía marítima').",
+   "correct": "a lo largo de todo el Tetis mediterráneo",
+   "checked_in": "Usual Spanish usage"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "seaway-calque",
+   "en_sentence": "The appearance of Mosasaurus species at 79.5 Ma caused a complete faunal turnover in the Western Interior Seaway, profoundly restructuring marine ecosystems.",
+   "es_sentence": "La aparición de especies de Mosasaurus a los 79,5 millones de años provocó un cambio faunístico completo en el Paso Marino del Interior Occidental, reestructurando profundamente los ecosistemas marinos.",
+   "problem": "'Paso Marino del Interior Occidental' is not the established Spanish name.",
+   "correct": "la Vía Marítima Interior Occidental (Mar Interior Occidental)",
+   "checked_in": "Usual Spanish usage"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "once-calque",
+   "en_sentence": "More than fifty species were once attributed to the genus Mosasaurus.",
+   "es_sentence": "Más de cincuenta especies fueron atribuidas en un momento al género Mosasaurus.",
+   "problem": "'en un momento' is a calque of 'once'; in Spanish it reads as 'at one moment'.",
+   "correct": "Más de cincuenta especies se atribuyeron en el pasado al género Mosasaurus.",
+   "checked_in": ""
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "once-calque",
+   "en_sentence": "Researchers once estimated that the jaw length of M. hoffmanni was one-tenth of its total body length, while another study using a smaller partial jaw estimated the maximum length of M. hoffmanni to be 17.6 meters.",
+   "es_sentence": "Los investigadores estimaron en un momento que la longitud de la mandíbula de M. hoffmanni era una décima parte de su longitud corporal total, mientras que otro estudio que utilizaba una mandíbula parcial más pequeña calculó que la longitud máxima de M. hoffmanni era de 17,6 metros.",
+   "problem": "Same calque 'en un momento' for 'once'.",
+   "correct": "En su día se estimó que...",
+   "checked_in": ""
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "overstated-completeness",
+   "en_sentence": "A nearly complete skeleton (SDSM 452) possessed seven cervical vertebrae, thirty-eight dorsal vertebrae, eight pygal vertebrae, and sixty-eight caudal vertebrae.",
+   "es_sentence": "Un esqueleto casi completo (SDSM 452) poseía siete vértebras cervicales, treinta y ocho dorsales, ocho sacras y sesenta y ocho caudales.",
+   "problem": "Source calls SDSM 452 one of the most complete in vertebral representation (Mosasaurus sp.), not a nearly complete skeleton.",
+   "correct": "One of the most complete vertebral series known (SDSM 452, Mosasaurus sp.) has...",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Postcranial skeleton)"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "scope-juveniles",
+   "en_sentence": "Microanatomical studies show that juvenile Mosasaurus bone structures are comparable to those of adults.",
+   "es_sentence": "Los estudios microanatómicos muestran que las estructuras óseas de los juveniles de Mosasaurus son comparables a las de los adultos.",
+   "problem": "Source says studies on juvenile Mosasaurus and related genera; text restricts it to Mosasaurus.",
+   "correct": "Microanatomical studies of juvenile Mosasaurus and related genera...",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Life history)"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "certainty",
+   "en_sentence": "Mosasaurus and Prognathodon were the dominant and ecologically diversified mosasaur taxa throughout the Mediterranean Tethys seaway.",
+   "es_sentence": "El Mosasaurus y el Prognathodon fueron los taxones de mosasaurios dominantes y ecológicamente diversificados a lo largo de todo el paso marino mediterráneo del mar de Tethis.",
+   "problem": "Source hedges ('appear to have been the dominant taxa').",
+   "correct": "appear to have been the dominant mosasaurs",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Mediterranean Tethys)"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "reported-as-fact",
+   "en_sentence": "A subadult M. hoffmanni skeleton nicknamed \"Lars\" was recovered near Maastricht and contains acid-corroded bones of a juvenile turtle and other unidentified animals in its gut region.",
+   "es_sentence": "Un esqueleto de un subadulto de M. hoffmanni apodado «Lars» fue recuperado cerca de Maastricht y contiene huesos corroídos por ácido de una tortuga juvenil y otros animales no identificados en su región abdominal.",
+   "problem": "Lars's gut contents were reported at a 2024 conference (not yet a formal description); stated as established.",
+   "correct": "...reported in 2024 to contain acid-corroded bones...",
+   "checked_in": "enwiki Mosasaurus oldid=1381031127 (Feeding)"
+  }
+ ]
+}

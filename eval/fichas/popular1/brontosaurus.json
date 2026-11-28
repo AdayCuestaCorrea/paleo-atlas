@@ -1,0 +1,147 @@
+{
+ "taxon_key": "brontosaurus",
+ "en_sentences": 26,
+ "es_sentences": 24,
+ "findings": [
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "missing-antecedent",
+   "en_sentence": "",
+   "es_sentence": "Sus extremidades anteriores eran más cortas que las posteriores, lo que confería al animal una postura distintiva.",
+   "problem": "The Spanish page omits the opening sentence (large quadrupedal dinosaur, long neck, whip-like tail), so the page starts with 'Sus extremidades...' whose possessive refers to nothing introduced.",
+   "correct": "Add the missing opening: 'Brontosaurus era un gran dinosaurio cuadrúpedo de cuello largo y cola terminada en una estructura en forma de látigo.' before this sentence.",
+   "checked_in": "texts brontosaurus.en.json vs .es.json; fact F006/F032"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "invented-detail",
+   "en_sentence": "Its forelimbs were shorter than its hindlimbs, giving the animal a distinctive stance.",
+   "es_sentence": "Sus extremidades anteriores eran más cortas que las posteriores, lo que confería al animal una postura distintiva.",
+   "problem": "Source says the forelimbs were only 'slightly' shorter and says nothing about a 'distinctive stance'; that consequence is invented.",
+   "correct": "Its forelimbs were slightly shorter than its hindlimbs. / Sus extremidades anteriores eran algo más cortas que las posteriores.",
+   "checked_in": "fact F032 quote (enwiki Description)"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "wrong-term",
+   "en_sentence": "",
+   "es_sentence": "Las simulaciones por ordenador sugieren que el largo y afilado de la cola recordaba a un látigo capaz de producir un sonido de estallido superior a 200 decibelios, comparable al de una cañonera.",
+   "problem": "'cañonera' means a gunboat, not a cannon; and 'el largo y afilado de la cola' is ungrammatical ('afilado' = sharp, not tapering).",
+   "correct": "Las simulaciones por ordenador sugieren que la cola, larga y ahusada como un látigo, podía producir un chasquido de más de 200 decibelios, comparable al de un cañón.",
+   "checked_in": "fact F068/F069 quotes; Spanish usage"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "misread-source",
+   "en_sentence": "Computer simulations suggest the long, tapering tail resembled a bullwhip capable of producing a cracking sound over 200 decibels, comparable to a cannon.",
+   "es_sentence": "Las simulaciones por ordenador sugieren que el largo y afilado de la cola recordaba a un látigo capaz de producir un sonido de estallido superior a 200 decibelios, comparable al de una cañonera.",
+   "problem": "The bullwhip-like shape of the tail is anatomy, not a result of the simulation; Myhrvold's simulation is what suggested the >200 dB crack (for diplodocid sauropods generally).",
+   "correct": "The long, tapering tail resembled a bullwhip, and computer simulations suggest diplodocids like Brontosaurus could crack it with a sound of over 200 decibels, comparable to a cannon.",
+   "checked_in": "fact F068/F069 quotes (enwiki Tail)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "misspelled-name",
+   "en_sentence": "A 2015 study by Emmanuel Tschopp and colleagues determined that Brontosaurus is a distinct genus rather than a synonym of Apatosaurus.",
+   "es_sentence": "Un estudio de 2015 realizado por Emmanuel Tschopp y colegas determinó que el *Brontosaurus* es un género distinto en lugar de un sinónimo del *Apatosaurus*.",
+   "problem": "The author is Emanuel Tschopp (one 'm'); the enwiki intro misspells it while the same article's discovery section (F029) spells it correctly.",
+   "correct": "A 2015 study by Emanuel Tschopp and colleagues ... / Un estudio de 2015 de Emanuel Tschopp y colaboradores ...",
+   "checked_in": "facts F005 vs F029 quotes; Tschopp, Mateus & Benson 2015, PeerJ"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "overstated-certainty",
+   "en_sentence": "A 2015 study by Emmanuel Tschopp and colleagues determined that Brontosaurus is a distinct genus rather than a synonym of Apatosaurus.",
+   "es_sentence": "Un estudio de 2015 realizado por Emmanuel Tschopp y colegas determinó que el *Brontosaurus* es un género distinto en lugar de un sinónimo del *Apatosaurus*.",
+   "problem": "'determined' presents the 2015 result as settled, while the page's last sentence says the status is still debated; source says 'found it to be distinct'.",
+   "correct": "A 2015 study by Emanuel Tschopp and colleagues concluded that Brontosaurus is a distinct genus rather than a synonym of Apatosaurus. / ... concluyó que ...",
+   "checked_in": "facts F005, F014 (enwiki intro)"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "omitted-sentence",
+   "en_sentence": "Robert T. Bakker argued in the 1990s that Apatosaurus excelsus should remain a separate genus from Apatosaurus ajax.",
+   "es_sentence": "",
+   "problem": "The Bakker sentence (1990s argument for a separate genus) has no Spanish counterpart; ES omits it.",
+   "correct": "Robert T. Bakker defendió en la década de 1990 que A. excelsus era lo bastante distinto de A. ajax como para merecer un género propio.",
+   "checked_in": "texts brontosaurus.en.json vs .es.json; fact F030"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "wrong-scope",
+   "en_sentence": "Trackways indicate Brontosaurus could travel an average of 20 to 40 km per day and reach speeds of 20 to 30 km/h.",
+   "es_sentence": "Las huellas indican que el *Brontosaurus* podía viajar un promedio de 20 a 40 km por día y alcanzar velocidades de 20 a 30 km/h.",
+   "problem": "No trackway is attributed to Brontosaurus; the source says trackways of sauropods in general ('sauropods like Brontosaurus') give these ranges and potential top speeds.",
+   "correct": "Sauropod trackways suggest animals like Brontosaurus travelled about 20–40 km a day and could potentially reach 20–30 km/h. / Las huellas de saurópodos sugieren que animales como Brontosaurus recorrían unos 20–40 km al día y podían alcanzar quizá 20–30 km/h.",
+   "checked_in": "facts F057/F126 quotes (enwiki & eswiki)"
+  },
+  {
+   "lang": "both",
+   "severity": "low",
+   "cause": "overstated-certainty",
+   "en_sentence": "The single forelimb claw was likely used for grasping tree trunks while rearing up to feed, rather than for defense or foraging.",
+   "es_sentence": "La única garra de la extremidad anterior probablemente se utilizaba para agarrar troncos de árboles mientras se alzaba para alimentarse, en lugar de para defensa o búsqueda de alimento.",
+   "problem": "Source (about sauropods generally) calls defense unlikely but leaves foraging as possible; 'rather than ... foraging' rules it out, which the source does not.",
+   "correct": "The single forelimb claw was most probably used to grasp objects such as tree trunks when rearing; a defensive use is unlikely.",
+   "checked_in": "fact F058 quote (enwiki Paleobiology)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "invented-causality",
+   "en_sentence": "Research suggests Brontosaurus likely possessed an avian-style respiratory system to help regulate body heat.",
+   "es_sentence": "La investigación sugiere que el *Brontosaurus* probablemente poseía un sistema respiratorio al estilo de las aves para ayudar a regular la temperatura corporal.",
+   "problem": "Source (Wedel) says an avian-style respiratory system would have let sauropods dump more heat; it does not say the system existed 'to' regulate body heat, and it is about sauropods, not Brontosaurus specifically.",
+   "correct": "Sauropods like Brontosaurus probably had a bird-like respiratory system, which according to Matt Wedel would have helped them shed excess heat.",
+   "checked_in": "fact F060 quote (enwiki Physiology)"
+  },
+  {
+   "lang": "both",
+   "severity": "medium",
+   "cause": "ambiguous-place",
+   "en_sentence": "The family Diplodocidae, to which Brontosaurus belongs, first evolved in the Middle Jurassic in what is now Georgia before spreading across North America in the Late Jurassic.",
+   "es_sentence": "La familia Diplodocidae, a la que pertenece el *Brontosaurus*, evolucionó por primera vez en el Jurásico Medio en lo que hoy es Georgia antes de extenderse por América del Norte en el Jurásico Superior.",
+   "problem": "'Georgia' means the Caucasus country (Middle Jurassic records), but next to 'North America' readers will read it as the US state; also the oldest record is presented as the place of origin.",
+   "correct": "The oldest diplodocids are known from the Middle Jurassic of Georgia, in the Caucasus; the family spread to North America in the Late Jurassic. / Los diplodócidos más antiguos se conocen del Jurásico Medio de Georgia (Cáucaso)...",
+   "checked_in": "fact F050 quote (enwiki Classification); paleontology knowledge"
+  },
+  {
+   "lang": "es",
+   "severity": "medium",
+   "cause": "wrong-tense",
+   "en_sentence": "",
+   "es_sentence": "Habita en la Formación Morrison del actual Utah y Wyoming.",
+   "problem": "Present tense 'Habita' says the extinct animal lives there today; EN uses past 'inhabited'.",
+   "correct": "Habitó en la Formación Morrison de los actuales Utah y Wyoming.",
+   "checked_in": "brontosaurus.en.json; Spanish grammar"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "untranslated-title",
+   "en_sentence": "",
+   "es_sentence": "El montaje de un esqueleto de *Brontosaurus* sirvió como un punto clave de la trama en la película de 1938 Bringing Up Baby.",
+   "problem": "The film is known in Spain as 'La fiera de mi niña'; the English title is given without it or italics.",
+   "correct": "...en la película de 1938 *La fiera de mi niña* (Bringing Up Baby).",
+   "checked_in": "fact F083; Spanish release title"
+  },
+  {
+   "lang": "es",
+   "severity": "low",
+   "cause": "calque",
+   "en_sentence": "",
+   "es_sentence": "Las vértebras cervicales robustas del *Brontosaurus* tenían requisitos energéticos costosos, lo que sugiere que su evolución cumplió una función importante.",
+   "problem": "'requisitos energéticos costosos' is a calque of 'expensive energy requirements' and is not idiomatic Spanish.",
+   "correct": "Las robustas vértebras cervicales del Brontosaurus suponían un alto coste energético, lo que sugiere que su evolución respondía a una función importante.",
+   "checked_in": "fact F072; Spanish usage"
+  }
+ ]
+}

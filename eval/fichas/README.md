@@ -232,3 +232,24 @@ Measured with the same review over the texts as they are now:
 | High or medium, Spanish | 30.6 % | 29.3 % |
 
 The status page computes this "after" figure at each build.
+
+## Popular pages (2026-11-28)
+
+The same blind review on 14 pages people are likely to open after the famous 15 (`popular1/`): *Mosasaurus, Pteranodon, Otodus* (megalodon), *Raphus* (dodo), *Quetzalcoatlus, Dunkleosteus, Utahraptor, Deinonychus, Brontosaurus, Therizinosaurus, Microraptor, Baryonyx, Argentinosaurus, Liopleurodon*.
+
+| Sentences with a problem | English (310) | Spanish (303) |
+|---|---|---|
+| High | 2.9 % | 4.3 % |
+| High or medium | 17.1 % | 28.1 % |
+| Any | 30.0 % | 47.2 % |
+
+178 findings: 13 high, 83 medium, 82 low.
+
+Examples of the high ones:
+- "skates" translated as "pastillas" (pills);
+- *Therizinosaurus* with "a single claw" per arm;
+- *Microraptor* as "the parent group" of its own subfamily;
+- a *Baryonyx* skull length that belongs to *Suchomimus*;
+- *Mosasaurus*'s pygal vertebrae translated as sacral.
+
+All were fixed by hand with `scripts/hand_fix.py` and passed `paleo recheck-texts`; `popular1/open.csv` lists the 4 low ones left.

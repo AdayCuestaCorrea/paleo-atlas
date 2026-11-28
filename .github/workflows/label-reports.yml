@@ -1,0 +1,24 @@
+name: Label error reports
+
+# Reports sent from a page's "Spotted a mistake?" link get the `ficha` label even when
+# GitHub opens a plain issue instead of the form (its mobile site does), because labels
+# in the link only apply for people with write access. Matched by the title the link
+# fills in (site/build.py, report_url).
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    if: startsWith(github.event.issue.title, 'Error en la ficha de') || startsWith(github.event.issue.title, 'Error on the page of')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Add the ficha label
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: gh issue edit "$NUMBER" --repo "$REPO" --add-label ficha

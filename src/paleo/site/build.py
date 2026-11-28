@@ -40,9 +40,18 @@ ISSUES_URL = f"{REPO_URL}/issues/new"
 
 
 def report_url(title: str, page: str, lang: str) -> str:
-    """Link to the repo's error-report issue form, filled in with the page and language."""
+    """Link to the repo's error-report issue form, filled in with the page and language.
+    GitHub's mobile site opens a plain issue instead of the form (seen 2026-11-28), so
+    the link also carries a filled-in body with the same fields; the form ignores it.
+    Labels in the link only apply for people with write access: the `ficha` label of a
+    report from anyone else comes from the form or from .github/workflows/label-reports.yml."""
+    body = (
+        f"Ficha / Page: {page}\nIdioma / Language: {lang}\n\n"
+        "¿Qué está mal? / What is wrong?\n\n\n"
+        "Fuente (opcional) / Source (optional):\n"
+    )
     query = {"template": "error-report.yml", "labels": "ficha", "title": title, "page": page,
-             "lang": lang}  # fmt: skip
+             "lang": lang, "body": body}  # fmt: skip
     return f"{ISSUES_URL}?{urlencode(query)}"
 
 

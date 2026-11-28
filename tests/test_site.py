@@ -387,5 +387,8 @@ def test_each_page_links_to_the_error_report_form():
     assert query["template"] == ["error-report.yml"]
     assert query["page"] == ["https://x.io/es/taxones/t.html"]
     assert query["lang"] == ["es"] and query["title"] == ["Error en la ficha de Tyrannosaurus"]
+    # without the form (GitHub's mobile site), the plain issue still carries the fields
+    body = query["body"][0]
+    assert "https://x.io/es/taxones/t.html" in body and "What is wrong?" in body
     for lang in ("es", "en"):
         assert builder().i18n[lang]["report_error"]  # the link text exists in both languages

@@ -1,0 +1,105 @@
+{
+ "taxon": "Yelapia",
+ "taxon_key": "yelapia",
+ "generator": "groq/openai/gpt-oss-120b",
+ "prompt_version": "extract-facts-v3",
+ "sources_hash": "84dd8cdf95ce7a61",
+ "generated_at": "2026-11-30T19:35:09+00:00",
+ "citations": {
+  "yelapia:table:1": {
+   "source": "wikipedia_table",
+   "title": "2026 in paleoichthyology (table of new taxa)",
+   "url": "https://en.wikipedia.org/wiki/2026_in_paleoichthyology?oldid=1388837923",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "yelapia:study:1": {
+   "source": "crossref",
+   "title": "A highly diverse shark fauna from southern Gondwana (Carboniferous, Argentina) with Devonian affinities (Journal of Vertebrate Paleontology, 2026)",
+   "url": "https://doi.org/10.1080/02724634.2026.2754835",
+   "doi": "10.1080/02724634.2026.2754835",
+   "license": "metadata (Crossref)"
+  }
+ },
+ "facts": [
+  {
+   "fact_id": "F001",
+   "statement": "Yelapia is a newly described genus and species of shark.",
+   "category": "discovery",
+   "chunk_id": "yelapia:table:1",
+   "lang": "en",
+   "quote": "Novelty: Gen. et sp. nov",
+   "quote_sha": "e39d78823e43c99c"
+  },
+  {
+   "fact_id": "F002",
+   "statement": "The genus Yelapia was named by De Pasqua and colleagues.",
+   "category": "discovery",
+   "chunk_id": "yelapia:table:1",
+   "lang": "en",
+   "quote": "Authors: De Pasqua et al.",
+   "quote_sha": "2c2f5bf8c4d09c68"
+  },
+  {
+   "fact_id": "F003",
+   "statement": "Yelapia lived during the Carboniferous period.",
+   "category": "time_and_habitat",
+   "chunk_id": "yelapia:table:1",
+   "lang": "en",
+   "quote": "Age: Carboniferous",
+   "quote_sha": "479cca293044ec2b"
+  },
+  {
+   "fact_id": "F004",
+   "statement": "The type locality of Yelapia is the Santa Elena Formation in Argentina.",
+   "category": "discovery",
+   "chunk_id": "yelapia:table:1",
+   "lang": "en",
+   "quote": "Type locality: Santa Elena Formation\nCountry: Argentina",
+   "quote_sha": "43eb5b777696027d"
+  },
+  {
+   "fact_id": "F005",
+   "statement": "Yelapia belongs to the order Omalodontiformes.",
+   "category": "classification",
+   "chunk_id": "yelapia:table:1",
+   "lang": "en",
+   "quote": "A member of Omalodontiformes.",
+   "quote_sha": "48c9628d1283969c"
+  },
+  {
+   "fact_id": "F006",
+   "statement": "The genus Yelapia includes the species Yelapia vorax.",
+   "category": "classification",
+   "chunk_id": "yelapia:table:1",
+   "lang": "en",
+   "quote": "Genus includes new species Y. vorax.",
+   "quote_sha": "98fb4a3ce1e4cb26"
+  },
+  {
+   "fact_id": "F007",
+   "statement": "The study describing Yelapia was published in the Journal of Vertebrate Paleontology.",
+   "category": "discovery",
+   "chunk_id": "yelapia:study:1",
+   "lang": "en",
+   "quote": "Journal: Journal of Vertebrate Paleontology",
+   "quote_sha": "134206474637d887"
+  }
+ ],
+ "rejected": [
+  {
+   "chunk_id": "yelapia:study:1",
+   "statement": "Yelapia was reported in a 2026 study of a diverse Carboniferous shark fauna from southern Gondwana.",
+   "category": "paleobiology",
+   "quote": "A highly diverse shark fauna from southern Gondwana (Carboniferous, Argentina) with Devonian affinities",
+   "reason": "numbers not in the quote: ['2026']"
+  },
+  {
+   "chunk_id": "yelapia:study:1",
+   "statement": "The authors of the 2026 paper on Yelapia are Julieta J. De Pasqua, Claudia A. Marsicano, Nahuel Vega, and Adriana C. Mancuso.",
+   "category": "discovery",
+   "quote": "Authors: Julieta J. De Pasqua, Claudia A. Marsicano, Nahuel Vega, Adriana C. Mancuso",
+   "reason": "numbers not in the quote: ['2026']"
+  }
+ ]
+}

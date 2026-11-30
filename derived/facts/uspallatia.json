@@ -1,0 +1,105 @@
+{
+ "taxon": "Uspallatia",
+ "taxon_key": "uspallatia",
+ "generator": "groq/openai/gpt-oss-120b",
+ "prompt_version": "extract-facts-v3",
+ "sources_hash": "9e312d58aaba6964",
+ "generated_at": "2026-11-30T19:34:07+00:00",
+ "citations": {
+  "uspallatia:table:1": {
+   "source": "wikipedia_table",
+   "title": "2026 in paleoichthyology (table of new taxa)",
+   "url": "https://en.wikipedia.org/wiki/2026_in_paleoichthyology?oldid=1388837923",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "uspallatia:study:1": {
+   "source": "crossref",
+   "title": "A highly diverse shark fauna from southern Gondwana (Carboniferous, Argentina) with Devonian affinities (Journal of Vertebrate Paleontology, 2026)",
+   "url": "https://doi.org/10.1080/02724634.2026.2754835",
+   "doi": "10.1080/02724634.2026.2754835",
+   "license": "metadata (Crossref)"
+  }
+ },
+ "facts": [
+  {
+   "fact_id": "F001",
+   "statement": "Uspallatia is a newly described genus and species of shark.",
+   "category": "discovery",
+   "chunk_id": "uspallatia:table:1",
+   "lang": "en",
+   "quote": "Name: Uspallatia\nNovelty: Gen. et sp. nov",
+   "quote_sha": "416f0562925ce845"
+  },
+  {
+   "fact_id": "F002",
+   "statement": "The genus Uspallatia was described by De Pasqua and colleagues.",
+   "category": "discovery",
+   "chunk_id": "uspallatia:table:1",
+   "lang": "en",
+   "quote": "Authors: De Pasqua et al.",
+   "quote_sha": "2c2f5bf8c4d09c68"
+  },
+  {
+   "fact_id": "F003",
+   "statement": "Uspallatia lived during the Carboniferous period.",
+   "category": "time_and_habitat",
+   "chunk_id": "uspallatia:table:1",
+   "lang": "en",
+   "quote": "Age: Carboniferous",
+   "quote_sha": "479cca293044ec2b"
+  },
+  {
+   "fact_id": "F004",
+   "statement": "The type locality of Uspallatia is the Santa Elena Formation in Argentina.",
+   "category": "discovery",
+   "chunk_id": "uspallatia:table:1",
+   "lang": "en",
+   "quote": "Type locality: Santa Elena Formation\nCountry: Argentina",
+   "quote_sha": "43eb5b777696027d"
+  },
+  {
+   "fact_id": "F005",
+   "statement": "Uspallatia belongs to the subclass Euselachii, but its precise relationships are uncertain.",
+   "category": "classification",
+   "chunk_id": "uspallatia:table:1",
+   "lang": "en",
+   "quote": "A member of Euselachii of uncertain affinities.",
+   "quote_sha": "906d16b7216ba0d1"
+  },
+  {
+   "fact_id": "F006",
+   "statement": "The genus Uspallatia includes the species Uspallatia triangularis.",
+   "category": "classification",
+   "chunk_id": "uspallatia:table:1",
+   "lang": "en",
+   "quote": "Genus includes new species U. triangularis.",
+   "quote_sha": "383d30f39ddd2f98"
+  },
+  {
+   "fact_id": "F007",
+   "statement": "The study describing Uspallatia was published in the Journal of Vertebrate Paleontology in 2026.",
+   "category": "discovery",
+   "chunk_id": "uspallatia:study:1",
+   "lang": "en",
+   "quote": "Journal: Journal of Vertebrate Paleontology\nYear: 2026",
+   "quote_sha": "01582c6f1fcbf53c"
+  }
+ ],
+ "rejected": [
+  {
+   "chunk_id": "uspallatia:study:1",
+   "statement": "Uspallatia was reported in a 2026 study of a diverse Carboniferous shark fauna from southern Gondwana.",
+   "category": "discovery",
+   "quote": "A highly diverse shark fauna from southern Gondonia (Carboniferous, Argentina) with Devonian affinities",
+   "reason": "quote not found verbatim in the source"
+  },
+  {
+   "chunk_id": "uspallatia:study:1",
+   "statement": "The authors of the 2026 study on Uspallatia are Julieta J. De Pasqua, Claudia A. Marsicano, Nahuel Vega, and Adriana C. Mancuso.",
+   "category": "discovery",
+   "quote": "Authors: Julieta J. De Pasqua, Claudia A. Marsicano, Nahuel Vega, Adriana C. Mancuso",
+   "reason": "numbers not in the quote: ['2026']"
+  }
+ ]
+}

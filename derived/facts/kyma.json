@@ -1,0 +1,96 @@
+{
+ "taxon": "Kyma",
+ "taxon_key": "kyma",
+ "generator": "groq/openai/gpt-oss-120b",
+ "prompt_version": "extract-facts-v3",
+ "sources_hash": "c161c2885198ae85",
+ "generated_at": "2026-11-30T19:33:04+00:00",
+ "citations": {
+  "kyma:table:1": {
+   "source": "wikipedia_table",
+   "title": "2026 in paleoichthyology (table of new taxa)",
+   "url": "https://en.wikipedia.org/wiki/2026_in_paleoichthyology?oldid=1388837923",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "kyma:study:1": {
+   "source": "crossref",
+   "title": "A highly diverse shark fauna from southern Gondwana (Carboniferous, Argentina) with Devonian affinities (Journal of Vertebrate Paleontology, 2026)",
+   "url": "https://doi.org/10.1080/02724634.2026.2754835",
+   "doi": "10.1080/02724634.2026.2754835",
+   "license": "metadata (Crossref)"
+  }
+ },
+ "facts": [
+  {
+   "fact_id": "F001",
+   "statement": "Kyma is a newly described genus and species of shark from the Carboniferous period.",
+   "category": "description",
+   "chunk_id": "kyma:table:1",
+   "lang": "en",
+   "quote": "Name: Kyma\nNovelty: Gen. et sp. nov",
+   "quote_sha": "0337099af250ff1a"
+  },
+  {
+   "fact_id": "F002",
+   "statement": "Kyma belongs to the order Hybodontiformes.",
+   "category": "classification",
+   "chunk_id": "kyma:table:1",
+   "lang": "en",
+   "quote": "A member of Hybodontiformes.",
+   "quote_sha": "f6b742b5be801ffb"
+  },
+  {
+   "fact_id": "F003",
+   "statement": "The type locality of Kyma is the Santa Elena Formation in Argentina.",
+   "category": "time_and_habitat",
+   "chunk_id": "kyma:table:1",
+   "lang": "en",
+   "quote": "Type locality: Santa Elena Formation\nCountry: Argentina",
+   "quote_sha": "43eb5b777696027d"
+  },
+  {
+   "fact_id": "F004",
+   "statement": "The genus Kyma includes the species Kyma aida.",
+   "category": "description",
+   "chunk_id": "kyma:table:1",
+   "lang": "en",
+   "quote": "Genus includes new species K. aida.",
+   "quote_sha": "b4a7aa7c6b6a474e"
+  },
+  {
+   "fact_id": "F005",
+   "statement": "The study describing Kyma was published in the Journal of Vertebrate Paleontology.",
+   "category": "discovery",
+   "chunk_id": "kyma:study:1",
+   "lang": "en",
+   "quote": "Journal: Journal of Vertebrate Paleontology",
+   "quote_sha": "134206474637d887"
+  },
+  {
+   "fact_id": "F006",
+   "statement": "The authors of the study that named Kyma are Julieta J. De Pasqua, Claudia A. Marsicano, Nahuel Vega, and Adriana C. Mancuso.",
+   "category": "discovery",
+   "chunk_id": "kyma:study:1",
+   "lang": "en",
+   "quote": "Authors: Julieta J. De Pasqua, Claudia A. Marsicano, Nahuel Vega, Adriana C. Mancuso",
+   "quote_sha": "0c1802234299f17b"
+  }
+ ],
+ "rejected": [
+  {
+   "chunk_id": "kyma:table:1",
+   "statement": "Kyma was described by De Pasqua and colleagues in 2026.",
+   "category": "discovery",
+   "quote": "Authors: De Pasqua et al.\nAge: Carboniferous",
+   "reason": "numbers not in the quote: ['2026']"
+  },
+  {
+   "chunk_id": "kyma:study:1",
+   "statement": "Kyma was reported in a 2026 study of a diverse Carboniferous shark fauna from southern Gondwana.",
+   "category": "discovery",
+   "quote": "A highly diverse shark fauna from southern Gondwana (Carboniferous, Argentina) with Devonian affinities",
+   "reason": "numbers not in the quote: ['2026']"
+  }
+ ]
+}

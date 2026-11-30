@@ -1,0 +1,94 @@
+{
+ "taxon": "Elenaia",
+ "taxon_key": "elenaia",
+ "generator": "groq/openai/gpt-oss-120b",
+ "prompt_version": "extract-facts-v3",
+ "sources_hash": "8dedd00dc549afa9",
+ "generated_at": "2026-11-30T19:33:01+00:00",
+ "citations": {
+  "elenaia:table:1": {
+   "source": "wikipedia_table",
+   "title": "2026 in paleoichthyology (table of new taxa)",
+   "url": "https://en.wikipedia.org/wiki/2026_in_paleoichthyology?oldid=1388837923",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "elenaia:study:1": {
+   "source": "crossref",
+   "title": "A highly diverse shark fauna from southern Gondwana (Carboniferous, Argentina) with Devonian affinities (Journal of Vertebrate Paleontology, 2026)",
+   "url": "https://doi.org/10.1080/02724634.2026.2754835",
+   "doi": "10.1080/02724634.2026.2754835",
+   "license": "metadata (Crossref)"
+  }
+ },
+ "facts": [
+  {
+   "fact_id": "F001",
+   "statement": "Elenaia is a newly described genus and species of shark from the Carboniferous period.",
+   "category": "discovery",
+   "chunk_id": "elenaia:table:1",
+   "lang": "en",
+   "quote": "Name: Elenaia\nNovelty: Gen. et sp. nov",
+   "quote_sha": "e171ecb7e761ac81"
+  },
+  {
+   "fact_id": "F002",
+   "statement": "The genus Elenaia was named by De Pasqua and colleagues.",
+   "category": "discovery",
+   "chunk_id": "elenaia:table:1",
+   "lang": "en",
+   "quote": "Authors: De Pasqua et al.",
+   "quote_sha": "2c2f5bf8c4d09c68"
+  },
+  {
+   "fact_id": "F003",
+   "statement": "Fossils of Elenaia come from the Santa Elena Formation in Argentina.",
+   "category": "time_and_habitat",
+   "chunk_id": "elenaia:table:1",
+   "lang": "en",
+   "quote": "Type locality: Santa Elena Formation\nCountry: Argentina",
+   "quote_sha": "43eb5b777696027d"
+  },
+  {
+   "fact_id": "F004",
+   "statement": "Elenaia belongs to the subclass Euselachii, but its precise relationships are uncertain.",
+   "category": "classification",
+   "chunk_id": "elenaia:table:1",
+   "lang": "en",
+   "quote": "A member of Euselachii of uncertain affinities.",
+   "quote_sha": "906d16b7216ba0d1"
+  },
+  {
+   "fact_id": "F005",
+   "statement": "The genus Elenaia includes the species Elenaia rugosa.",
+   "category": "classification",
+   "chunk_id": "elenaia:table:1",
+   "lang": "en",
+   "quote": "Genus includes new species E. rugosa.",
+   "quote_sha": "ea1f4e509ba195c5"
+  }
+ ],
+ "rejected": [
+  {
+   "chunk_id": "elenaia:study:1",
+   "statement": "Elenaia was described in a 2026 paper titled \"A highly diverse shark fauna from southern Gondwana (Carboniferous, Argentina) with Devonian affinities\".",
+   "category": "discovery",
+   "quote": "Study title: A highly diverse shark fauna from southern Gondwana (Carboniferous, Argentina) with Devonian affinities",
+   "reason": "numbers not in the quote: ['2026']"
+  },
+  {
+   "chunk_id": "elenaia:study:1",
+   "statement": "The 2026 study on Elenaia was published in the Journal of Vertebrate Paleontology.",
+   "category": "discovery",
+   "quote": "Journal: Journal of Vertebrate Paleontology",
+   "reason": "numbers not in the quote: ['2026']"
+  },
+  {
+   "chunk_id": "elenaia:study:1",
+   "statement": "The authors of the 2026 study describing Elenaia are Julieta J. De Pasqua, Claudia A. Marsicano, Nahuel Vega, and Adriana C. Mancuso.",
+   "category": "discovery",
+   "quote": "Authors: Julieta J. De Pasqua, Claudia A. Marsicano, Nahuel Vega, Adriana C. Mancuso",
+   "reason": "numbers not in the quote: ['2026']"
+  }
+ ]
+}

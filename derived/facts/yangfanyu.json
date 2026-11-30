@@ -3,13 +3,34 @@
  "taxon_key": "yangfanyu",
  "generator": "groq/openai/gpt-oss-120b",
  "prompt_version": "extract-facts-v3",
- "sources_hash": "eb0103fcc207ce4f",
- "generated_at": "2026-11-13T14:56:43+00:00",
+ "sources_hash": "dbed5975c7f50d75",
+ "generated_at": "2026-11-30T19:35:07+00:00",
  "citations": {
   "yangfanyu:table:1": {
    "source": "wikipedia_table",
    "title": "2026 in paleoichthyology (table of new taxa)",
-   "url": "https://en.wikipedia.org/wiki/2026_in_paleoichthyology?oldid=1385090570",
+   "url": "https://en.wikipedia.org/wiki/2026_in_paleoichthyology?oldid=1388837923",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "yangfanyu:enwiki:1": {
+   "source": "wikipedia_article",
+   "title": "Yangfanyu (taxobox)",
+   "url": "https://en.wikipedia.org/wiki/Yangfanyu?oldid=1388835775",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "yangfanyu:enwiki:2": {
+   "source": "wikipedia_article",
+   "title": "Yangfanyu (introduction)",
+   "url": "https://en.wikipedia.org/wiki/Yangfanyu?oldid=1388835775",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "yangfanyu:enwiki:3": {
+   "source": "wikipedia_article",
+   "title": "Yangfanyu (Etymology)",
+   "url": "https://en.wikipedia.org/wiki/Yangfanyu?oldid=1388835775",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
@@ -24,42 +45,24 @@
  "facts": [
   {
    "fact_id": "F001",
-   "statement": "Yangfanyu is a newly described genus and species of early euantiarch fish.",
-   "category": "discovery",
-   "chunk_id": "yangfanyu:table:1",
+   "statement": "Yangfanyu lived during the Pragian stage of the Early Devonian epoch.",
+   "category": "time_and_habitat",
+   "chunk_id": "yangfanyu:enwiki:2",
    "lang": "en",
-   "quote": "Name: Yangfanyu\nNovelty: Gen. et sp. nov",
-   "quote_sha": "595002e486f27b3b"
+   "quote": "Yangfanyu is an extinct monotypic genus of antiarch placoderm that lived during the Pragian stage of the Early Devonian epoch.",
+   "quote_sha": "dac1391798dc629f"
   },
   {
    "fact_id": "F002",
-   "statement": "The genus Yangfanyu was described by Xian and colleagues.",
-   "category": "discovery",
-   "chunk_id": "yangfanyu:table:1",
+   "statement": "The type species of the genus is Yangfanyu anachoresis, with authority Xian et al., 2026.",
+   "category": "classification",
+   "chunk_id": "yangfanyu:enwiki:1",
    "lang": "en",
-   "quote": "Authors: Xian et al.",
-   "quote_sha": "2c9b9ae44dd54349"
+   "quote": "species: anachoresis\nauthority: Xian et al., 2026",
+   "quote_sha": "314ac0812ddb9dd8"
   },
   {
    "fact_id": "F003",
-   "statement": "Yangfanyu lived during the Pragian stage of the Early Devonian period.",
-   "category": "time_and_habitat",
-   "chunk_id": "yangfanyu:table:1",
-   "lang": "en",
-   "quote": "Age: Devonian (Pragian)",
-   "quote_sha": "721118c71f012bf4"
-  },
-  {
-   "fact_id": "F004",
-   "statement": "Fossils of Yangfanyu were found in China.",
-   "category": "time_and_habitat",
-   "chunk_id": "yangfanyu:table:1",
-   "lang": "en",
-   "quote": "Country: China",
-   "quote_sha": "247552ef7a71cbbd"
-  },
-  {
-   "fact_id": "F005",
    "statement": "Yangfanyu is an early member of the clade Euantiarcha.",
    "category": "classification",
    "chunk_id": "yangfanyu:table:1",
@@ -68,32 +71,56 @@
    "quote_sha": "2234c47e0e754848"
   },
   {
-   "fact_id": "F006",
-   "statement": "The genus Yangfanyu includes the species Y. anachoresis.",
-   "category": "classification",
-   "chunk_id": "yangfanyu:table:1",
+   "fact_id": "F004",
+   "statement": "The generic name Yangfanyu combines the Chinese words yangfan (“to raise the sail”) and yu (“fish”).",
+   "category": "curiosities",
+   "chunk_id": "yangfanyu:enwiki:3",
    "lang": "en",
-   "quote": "Genus includes new species Y. anachoresis.",
-   "quote_sha": "881a9ba26d240dfe"
+   "quote": "The generic name Yangfanyu is derived from the Chinese words yangfan and yu, meaning \"to raise the sail\" and \"fish\" respectively.",
+   "quote_sha": "6c8ea92286953c9a"
+  },
+  {
+   "fact_id": "F005",
+   "statement": "The specific epithet anachoresis means “set sail” in Greek.",
+   "category": "curiosities",
+   "chunk_id": "yangfanyu:enwiki:3",
+   "lang": "en",
+   "quote": "The specific epithet of the type species, Yangfanyu anachoresis, means \"set sail\" in Greek.",
+   "quote_sha": "937062af0f4702f0"
+  },
+  {
+   "fact_id": "F006",
+   "statement": "Fossils of Yangfanyu were recovered from the Pragian (Early Devonian) of Guangnan, Yunnan Province, China.",
+   "category": "discovery",
+   "chunk_id": "yangfanyu:study:1",
+   "lang": "en",
+   "quote": "The earliest euantiarch from the Pragian (Early Devonian) of Guangnan, Yunnan Province, China",
+   "quote_sha": "aae93381e5712137"
   },
   {
    "fact_id": "F007",
-   "statement": "The study describing Yangfanyu was published in The Science of Nature in 2026.",
+   "statement": "The description of Yangfanyu was published in 2026 in the journal The Science of Nature by Zumin Xian, Qinyuan Xue, Yingtian Zhao, Qiang Li, and Min Zhu.",
    "category": "discovery",
    "chunk_id": "yangfanyu:study:1",
    "lang": "en",
-   "quote": "Journal: The Science of Nature\nYear: 2026",
-   "quote_sha": "9dc2de1f85b9aef5"
-  },
-  {
-   "fact_id": "F008",
-   "statement": "The authors of the Yangfanyu study are Zumin Xian, Qinyuan Xue, Yingtian Zhao, Qiang Li, and Min Zhu.",
-   "category": "discovery",
-   "chunk_id": "yangfanyu:study:1",
-   "lang": "en",
-   "quote": "Authors: Zumin Xian, Qinyuan Xue, Yingtian Zhao, Qiang Li, Min Zhu",
-   "quote_sha": "30c1a26b395e481f"
+   "quote": "Study title: The earliest euantiarch from the Pragian (Early Devonian) of Guangnan, Yunnan Province, China\nJournal: The Science of Nature\nYear: 2026\nAuthors: Zumin Xian, Qinyuan Xue, Yingtian Zhao, Qiang Li, Min Zhu",
+   "quote_sha": "9d8c64c6e68bc26e"
   }
  ],
- "rejected": []
+ "rejected": [
+  {
+   "chunk_id": "yangfanyu:enwiki:2",
+   "statement": "Yangfanyu is an extinct monotypic genus of antiarch placoderm.",
+   "category": "description",
+   "quote": "Yangfanyu is an extinct monotypic genus of antiarch placoderm that lived during the Pragian stage of the Early Devonian epoch.",
+   "reason": "statement copies the source wording: 'Yangfanyu is an extinct monotypic genus of antiarch'"
+  },
+  {
+   "chunk_id": "yangfanyu:table:1",
+   "statement": "Yangfanyu was described as a new genus and species by Xian et al. in 2026.",
+   "category": "discovery",
+   "quote": "Authors: Xian et al.\nAge: Devonian (Pragian)\nNovelty: Gen. et sp. nov",
+   "reason": "quote not found verbatim in the source"
+  }
+ ]
 }

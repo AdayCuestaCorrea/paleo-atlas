@@ -1,0 +1,175 @@
+[
+ {
+  "started_at": "2026-12-07T19:55:55Z",
+  "trigger": "schedule",
+  "changed": true,
+  "status": "ok",
+  "finished_at": "2026-12-07T20:12:52Z",
+  "steps": [
+   {
+    "name": "Set up job",
+    "conclusion": "success",
+    "seconds": 3
+   },
+   {
+    "name": "Run actions/checkout@v7.0.1",
+    "conclusion": "success",
+    "seconds": 5
+   },
+   {
+    "name": "Check out the data branch",
+    "conclusion": "success",
+    "seconds": 6
+   },
+   {
+    "name": "Run astral-sh/setup-uv@v10.3.3",
+    "conclusion": "success",
+    "seconds": 10
+   },
+   {
+    "name": "Install",
+    "conclusion": "success",
+    "seconds": 5
+   },
+   {
+    "name": "Anything new?",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Ingest and parse",
+    "conclusion": "success",
+    "seconds": 136
+   },
+   {
+    "name": "Facts and texts for pending species (Groq)",
+    "conclusion": "success",
+    "seconds": 733
+   },
+   {
+    "name": "dbt build",
+    "conclusion": "success",
+    "seconds": 47
+   },
+   {
+    "name": "Silhouettes for the size comparator",
+    "conclusion": "success",
+    "seconds": 0
+   },
+   {
+    "name": "Build the website",
+    "conclusion": "success",
+    "seconds": 98
+   }
+  ],
+  "sources_changed": {
+   "commons/files": 126,
+   "commons/taxon_files": 4,
+   "crossref/works": 1,
+   "news/items": 1,
+   "pbdb/taxa": 119,
+   "wikimedia/genus_articles": 362,
+   "wikipedia_articles/en": 5
+  },
+  "wikipedia_revisions": {
+   "2026_in_archosaur_paleontology": 1390085000,
+   "2026_in_paleoichthyology": 1389785808,
+   "2026_in_reptile_paleontology": 1389820975
+  },
+  "wikipedia_new_revisions": [
+   "2026_in_archosaur_paleontology"
+  ],
+  "summary": {
+   "totals": {
+    "taxa_new": 126,
+    "taxa_known": 26,
+    "events": 20052,
+    "studies": 11148,
+    "texts_en": 2845,
+    "texts_es": 2834,
+    "gallery_images": 1398,
+    "texts_pending": 0
+   },
+   "events_by_type": {
+    "description": 10512,
+    "entry_changed": 4,
+    "invalidated": 807,
+    "new_study": 2410,
+    "recombined": 2402,
+    "replaced": 188,
+    "revalidated": 676,
+    "study_corrected": 4,
+    "synonymized": 3049
+   },
+   "pbdb": {
+    "genus": {
+     "matched": 4751,
+     "total": 4751
+    },
+    "known": {
+     "matched": 25,
+     "total": 26
+    },
+    "new": {
+     "matched": 44,
+     "total": 126
+    }
+   },
+   "images": {
+    "phylopic/clade": 2341,
+    "commons/taxon": 2076,
+    "phylopic/group": 298,
+    "phylopic/taxon": 174,
+    "phylopic/genus": 14
+   }
+  },
+  "changes_since_previous": {
+   "studies": 1,
+   "gallery_images": 1
+  },
+  "dbt": {
+   "counts": {
+    "pass": 208,
+    "success": 83,
+    "warn": 4
+   },
+   "tests": {
+    "data": {
+     "pass": 198,
+     "warn": 4
+    },
+    "unit": {
+     "pass": 10
+    }
+   },
+   "issues": [
+    {
+     "status": "warn",
+     "node": "assert_catalog_homonyms",
+     "failures": 1
+    },
+    {
+     "status": "warn",
+     "node": "not_null_stg_wikipedia__new_taxa_primary_doi",
+     "failures": 4
+    },
+    {
+     "status": "warn",
+     "node": "not_null_stg_wikipedia__research_items_primary_doi",
+     "failures": 11
+    },
+    {
+     "status": "warn",
+     "node": "assert_pbdb_lag_warning",
+     "failures": 82
+    }
+   ]
+  },
+  "llm_tokens": {
+   "openai/gpt-oss-120b": {
+    "requests": 24,
+    "tokens": 61707
+   }
+  }
+ }
+]

@@ -3,13 +3,13 @@
  "taxon_key": "pterolestes",
  "generator": "groq/openai/gpt-oss-120b",
  "prompt_version": "extract-facts-v3",
- "sources_hash": "21ee135228bbfbae",
- "generated_at": "2026-12-08T00:08:37+00:00",
+ "sources_hash": "b53a812a85ca360a",
+ "generated_at": "2026-12-08T18:49:49+00:00",
  "citations": {
   "pterolestes:table:1": {
    "source": "wikipedia_table",
    "title": "2026 in archosaur paleontology (table of new taxa)",
-   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1390168589",
+   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1390277267",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
@@ -45,16 +45,25 @@
  "facts": [
   {
    "fact_id": "F001",
-   "statement": "Pterolestes is classified as a dromaeosaurid theropod.",
+   "statement": "The genus Pterolestes was formally established by Ruebenstahl et al. in 2026.",
    "category": "classification",
-   "chunk_id": "pterolestes:table:1",
+   "chunk_id": "pterolestes:enwiki:1",
    "lang": "en",
-   "quote": "A dromaeosaurid theropod.",
-   "quote_sha": "03367c11db18d49c"
+   "quote": "parent_authority: Ruebenstahl et al., 2026",
+   "quote_sha": "771483c13a678f28"
   },
   {
    "fact_id": "F002",
-   "statement": "Pterolestes lived in the Late Cretaceous and its fossils come from the Djadokhta Formation of Mongolia.",
+   "statement": "The species Pterolestes fenex was named by Ruebenstahl et al. in 2026.",
+   "category": "classification",
+   "chunk_id": "pterolestes:enwiki:1",
+   "lang": "en",
+   "quote": "authority: Ruebenstahl et al., 2026",
+   "quote_sha": "e5857bf060386a04"
+  },
+  {
+   "fact_id": "F003",
+   "statement": "Pterolestes lived during the Late Cretaceous in the Djadokhta Formation of Mongolia.",
    "category": "time_and_habitat",
    "chunk_id": "pterolestes:enwiki:2",
    "lang": "en",
@@ -62,8 +71,17 @@
    "quote_sha": "1be9411eec2ebe47"
   },
   {
-   "fact_id": "F003",
-   "statement": "The genus is known from a partial skull and skeleton.",
+   "fact_id": "F004",
+   "statement": "Pterolestes is a dromaeosaurid theropod dinosaur.",
+   "category": "description",
+   "chunk_id": "pterolestes:table:1",
+   "lang": "en",
+   "quote": "A dromaeosaurid theropod.",
+   "quote_sha": "03367c11db18d49c"
+  },
+  {
+   "fact_id": "F005",
+   "statement": "Pterolestes is known from a partial skull and skeleton.",
    "category": "description",
    "chunk_id": "pterolestes:enwiki:2",
    "lang": "en",
@@ -71,16 +89,7 @@
    "quote_sha": "dcdaa9451c574270"
   },
   {
-   "fact_id": "F004",
-   "statement": "The specimen was first described in 2007 as a Velociraptor specimen.",
-   "category": "discovery",
-   "chunk_id": "pterolestes:enwiki:2",
-   "lang": "en",
-   "quote": "First described in 2007 as a specimen of Velociraptor",
-   "quote_sha": "b78d481d60b0ea4f"
-  },
-  {
-   "fact_id": "F005",
+   "fact_id": "F006",
    "statement": "Quill knobs on the ulna of Pterolestes provide the first direct evidence for pennaceous feathers in eudromaeosaurs.",
    "category": "curiosities",
    "chunk_id": "pterolestes:enwiki:2",
@@ -89,35 +98,17 @@
    "quote_sha": "768eebe89f18e016"
   },
   {
-   "fact_id": "F006",
-   "statement": "The genus authority for Pterolestes is Ruebenstahl et al., 2026.",
-   "category": "classification",
-   "chunk_id": "pterolestes:enwiki:1",
-   "lang": "en",
-   "quote": "parent_authority: Ruebenstahl et al., 2026",
-   "quote_sha": "771483c13a678f28"
-  },
-  {
    "fact_id": "F007",
-   "statement": "The species authority for Pterolestes fenex is Ruebenstahl et al., 2026.",
-   "category": "classification",
-   "chunk_id": "pterolestes:enwiki:1",
+   "statement": "The specimen was first described in 2007 as a Velociraptor.",
+   "category": "discovery",
+   "chunk_id": "pterolestes:enwiki:2",
    "lang": "en",
-   "quote": "authority: Ruebenstahl et al., 2026",
-   "quote_sha": "e5857bf060386a04"
+   "quote": "First described in 2007 as a specimen of Velociraptor",
+   "quote_sha": "b78d481d60b0ea4f"
   },
   {
    "fact_id": "F008",
-   "statement": "The generic name Pterolestes is also used for a bird described by Sundevall in 1874.",
-   "category": "curiosities",
-   "chunk_id": "pterolestes:table:1",
-   "lang": "en",
-   "quote": "The generic name is shared with Pterolestes Sundevall (1874).",
-   "quote_sha": "0cc3797450db7600"
-  },
-  {
-   "fact_id": "F009",
-   "statement": "Researchers suggest that Pterolestes represents a distinct genus split from the previously recognized Velociraptor mongoliensis complex based on subtle morphological differences.",
+   "statement": "Researchers suggest that the Velociraptor material includes a new genus, Pterolestes, distinguished by subtle morphological traits.",
    "category": "debate",
    "chunk_id": "pterolestes:abstract:1",
    "lang": "en",
@@ -128,9 +119,9 @@
  "rejected": [
   {
    "chunk_id": "pterolestes:table:1",
-   "statement": "Pterolestes was named as a new genus and species in 2026.",
+   "statement": "Pterolestes is a newly named genus and species of dromaeosaurid dinosaur described in 2026 by Ruebenstahl and colleagues, from the Late Cretaceous of Mongolia, but the name is preoccupied.",
    "category": "discovery",
-   "quote": "Novelty: Gen. et sp. nov",
+   "quote": "Name: Pterolestes Novelty: Gen. et sp. nov Status: Preoccupied Authors: Ruebenstahl et al. in Napoli et al. Age: Late Cretaceous Country: Mongolia",
    "reason": "numbers not in the quote: ['2026']"
   }
  ]

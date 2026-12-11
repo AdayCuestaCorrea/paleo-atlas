@@ -1,0 +1,153 @@
+[
+ {
+  "started_at": "2026-12-11T03:55:51Z",
+  "trigger": "backup",
+  "changed": false,
+  "status": "ok",
+  "finished_at": "2026-12-11T03:58:48Z",
+  "steps": [
+   {
+    "name": "Set up job",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Run actions/checkout@v7.0.1",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Check out the data branch",
+    "conclusion": "success",
+    "seconds": 8
+   },
+   {
+    "name": "Run astral-sh/setup-uv@v10.3.3",
+    "conclusion": "success",
+    "seconds": 7
+   },
+   {
+    "name": "Install",
+    "conclusion": "success",
+    "seconds": 4
+   },
+   {
+    "name": "Anything new?",
+    "conclusion": "success",
+    "seconds": 5
+   },
+   {
+    "name": "dbt build",
+    "conclusion": "success",
+    "seconds": 81
+   },
+   {
+    "name": "Silhouettes for the size comparator",
+    "conclusion": "success",
+    "seconds": 0
+   },
+   {
+    "name": "Build the website",
+    "conclusion": "in_progress",
+    "seconds": 96,
+    "partial": true
+   }
+  ],
+  "sources_changed": {},
+  "wikipedia_revisions": {
+   "2026_in_archosaur_paleontology": 1390772535,
+   "2026_in_paleoichthyology": 1390499002,
+   "2026_in_reptile_paleontology": 1390641243
+  },
+  "wikipedia_new_revisions": [],
+  "summary": {
+   "totals": {
+    "taxa_new": 131,
+    "taxa_known": 26,
+    "events": 20067,
+    "studies": 11157,
+    "texts_en": 2850,
+    "texts_es": 2839,
+    "gallery_images": 1437,
+    "texts_pending": 0
+   },
+   "events_by_type": {
+    "description": 10517,
+    "entry_changed": 8,
+    "invalidated": 807,
+    "new_study": 2416,
+    "recombined": 2402,
+    "replaced": 188,
+    "revalidated": 676,
+    "study_corrected": 4,
+    "synonymized": 3049
+   },
+   "pbdb": {
+    "genus": {
+     "matched": 4751,
+     "total": 4751
+    },
+    "known": {
+     "matched": 25,
+     "total": 26
+    },
+    "new": {
+     "matched": 44,
+     "total": 131
+    }
+   },
+   "images": {
+    "phylopic/clade": 2341,
+    "commons/taxon": 2082,
+    "phylopic/group": 298,
+    "phylopic/taxon": 173,
+    "phylopic/genus": 14
+   }
+  },
+  "changes_since_previous": {},
+  "dbt": {
+   "counts": {
+    "pass": 207,
+    "success": 83,
+    "warn": 5
+   },
+   "tests": {
+    "data": {
+     "pass": 197,
+     "warn": 5
+    },
+    "unit": {
+     "pass": 10
+    }
+   },
+   "issues": [
+    {
+     "status": "warn",
+     "node": "assert_catalog_homonyms",
+     "failures": 1
+    },
+    {
+     "status": "warn",
+     "node": "accepted_values_stg_wikipedia__new_taxa_status__valid__in_press__disputed__nomen_nudum__preprint__junior_synonym__unspecified",
+     "failures": 1
+    },
+    {
+     "status": "warn",
+     "node": "not_null_stg_wikipedia__new_taxa_primary_doi",
+     "failures": 4
+    },
+    {
+     "status": "warn",
+     "node": "not_null_stg_wikipedia__research_items_primary_doi",
+     "failures": 11
+    },
+    {
+     "status": "warn",
+     "node": "assert_pbdb_lag_warning",
+     "failures": 87
+    }
+   ]
+  },
+  "llm_tokens": {}
+ }
+]

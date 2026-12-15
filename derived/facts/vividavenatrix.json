@@ -1,0 +1,113 @@
+{
+ "taxon": "Vividavenatrix",
+ "taxon_key": "vividavenatrix",
+ "generator": "groq/openai/gpt-oss-120b",
+ "prompt_version": "extract-facts-v3",
+ "sources_hash": "e09ea6a363670dd6",
+ "generated_at": "2026-12-15T02:40:33+00:00",
+ "citations": {
+  "vividavenatrix:table:1": {
+   "source": "wikipedia_table",
+   "title": "2026 in archosaur paleontology (table of new taxa)",
+   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1391528777",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "vividavenatrix:enwiki:1": {
+   "source": "wikipedia_article",
+   "title": "Vividavenatrix (taxobox)",
+   "url": "https://en.wikipedia.org/wiki/Vividavenatrix?oldid=1391554563",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "vividavenatrix:enwiki:2": {
+   "source": "wikipedia_article",
+   "title": "Vividavenatrix (introduction)",
+   "url": "https://en.wikipedia.org/wiki/Vividavenatrix?oldid=1391554563",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "vividavenatrix:study:1": {
+   "source": "crossref",
+   "title": "New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan (Proceedings of the National Academy of Sciences, 2026)",
+   "url": "https://doi.org/10.1073/pnas.2614965123",
+   "doi": "10.1073/pnas.2614965123",
+   "license": "metadata (Crossref)"
+  },
+  "vividavenatrix:abstract:1": {
+   "source": "crossref",
+   "title": "New short-armed troodontid sheds light on the mosaic assembly of the diverse theropod body plan (abstract)",
+   "url": "https://doi.org/10.1073/pnas.2614965123",
+   "doi": "10.1073/pnas.2614965123",
+   "license": "publisher copyright"
+  }
+ },
+ "facts": [
+  {
+   "fact_id": "F001",
+   "statement": "The fossil originates from the Late Cretaceous (Cenomanian‑Santonian) Bayanshiree Formation in Mongolia.",
+   "category": "time_and_habitat",
+   "chunk_id": "vividavenatrix:table:1",
+   "lang": "en",
+   "quote": "Age: Late Cretaceous (Cenomanian-Santonian)\nType locality: Bayanshiree Formation\nCountry: Mongolia",
+   "quote_sha": "de7219a45bafe182"
+  },
+  {
+   "fact_id": "F002",
+   "statement": "Vividavenatrix is an extinct troodontid theropod dinosaur.",
+   "category": "classification",
+   "chunk_id": "vividavenatrix:enwiki:2",
+   "lang": "en",
+   "quote": "Vividavenatrix () is an extinct genus of troodontid theropod dinosaur",
+   "quote_sha": "67bc3f1cc31371a0"
+  },
+  {
+   "fact_id": "F003",
+   "statement": "Troodontids exhibit a negative allometric trend of forelimb reduction as body mass increases, converging with tyrannosauroids, alvarezsaurids, and non‑coelurosaur tetanurans.",
+   "category": "paleobiology",
+   "chunk_id": "vividavenatrix:abstract:1",
+   "lang": "en",
+   "quote": null,
+   "quote_sha": "af5521a738a5bf4e"
+  },
+  {
+   "fact_id": "F004",
+   "statement": "Researchers hypothesize that limb modularity evolved throughout Theropoda diversification rather than being exclusive to the origin of birds.",
+   "category": "debate",
+   "chunk_id": "vividavenatrix:abstract:1",
+   "lang": "en",
+   "quote": null,
+   "quote_sha": "a1e11219f1f8f751"
+  }
+ ],
+ "rejected": [
+  {
+   "chunk_id": "vividavenatrix:table:1",
+   "statement": "Vividavenatrix pandonyx was described as a new genus and species by Fabbri et al. in 2026.",
+   "category": "discovery",
+   "quote": "Novelty: Gen. et sp. nov\nAuthors: Fabbri et al.",
+   "reason": "numbers not in the quote: ['2026']"
+  },
+  {
+   "chunk_id": "vividavenatrix:enwiki:2",
+   "statement": "It is known from a nearly complete, articulated postcranial skeleton.",
+   "category": "description",
+   "quote": "known from a nearly complete, articulated postcranial skeleton",
+   "reason": "statement copies the source wording: 'known from a nearly complete articulated postcranial skeleton'"
+  },
+  {
+   "chunk_id": "vividavenatrix:abstract:1",
+   "statement": "The skeleton shows a mosaic of derived and plesiomorphic traits, including short forelimbs.",
+   "category": "paleobiology",
+   "quote": "shows a mosaic of derived and plesiomorphic traits, including short forelimbs",
+   "reason": "statement copies the source wording: 'shows a mosaic of derived and plesiomorphic traits'"
+  },
+  {
+   "chunk_id": "vividavenatrix:abstract:1",
+   "statement": "Phylogenetic analyses of 247 dinosaurs found no general correlation between limb proportions and body mass among theropods.",
+   "category": "paleobiology",
+   "quote": "we find no general correlation between limb proportions and body mass among theropods",
+   "reason": "numbers not in the quote: ['247']"
+  }
+ ]
+}

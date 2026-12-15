@@ -3,27 +3,41 @@
  "taxon_key": "pterolestes",
  "generator": "groq/openai/gpt-oss-120b",
  "prompt_version": "extract-facts-v3",
- "sources_hash": "bf189ac7cf52cd37",
- "generated_at": "2026-12-09T21:26:07+00:00",
+ "sources_hash": "799f57ab83b7fc7d",
+ "generated_at": "2026-12-15T02:14:30+00:00",
  "citations": {
   "pterolestes:table:1": {
    "source": "wikipedia_table",
    "title": "2026 in archosaur paleontology (table of new taxa)",
-   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1390534029",
+   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1391528777",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
   "pterolestes:enwiki:1": {
    "source": "wikipedia_article",
    "title": "Pterolestes (taxobox)",
-   "url": "https://en.wikipedia.org/wiki/Pterolestes?oldid=1390154744",
+   "url": "https://en.wikipedia.org/wiki/Pterolestes?oldid=1391411637",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
   "pterolestes:enwiki:2": {
    "source": "wikipedia_article",
    "title": "Pterolestes (introduction)",
-   "url": "https://en.wikipedia.org/wiki/Pterolestes?oldid=1390154744",
+   "url": "https://en.wikipedia.org/wiki/Pterolestes?oldid=1391411637",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "pterolestes:enwiki:3": {
+   "source": "wikipedia_article",
+   "title": "Pterolestes (Discovery and naming)",
+   "url": "https://en.wikipedia.org/wiki/Pterolestes?oldid=1391411637",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "pterolestes:enwiki:4": {
+   "source": "wikipedia_article",
+   "title": "Pterolestes (Classification)",
+   "url": "https://en.wikipedia.org/wiki/Pterolestes?oldid=1391411637",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
@@ -45,73 +59,98 @@
  "facts": [
   {
    "fact_id": "F001",
-   "statement": "Pterolestes lived during the Late Cretaceous period.",
-   "category": "time_and_habitat",
-   "chunk_id": "pterolestes:enwiki:1",
+   "statement": "The generic name Pterolestes is preoccupied because it had already been used for a bird genus described by Sundevall in 1874.",
+   "category": "curiosities",
+   "chunk_id": "pterolestes:table:1",
    "lang": "en",
-   "quote": "fossil_range: Late Cretaceous",
-   "quote_sha": "c566fe2e04c759dc"
+   "quote": "The generic name is shared with Pterolestes Sundevall (1874).",
+   "quote_sha": "0cc3797450db7600"
   },
   {
    "fact_id": "F002",
-   "statement": "The specimen was originally described in 2007 as a Velociraptor, but later recognized as a distinct genus.",
+   "statement": "Pterolestes fenex was formally named as a new genus and species in 2026 by Alexander A. Ruebenstahl and colleagues.",
    "category": "discovery",
-   "chunk_id": "pterolestes:enwiki:2",
+   "chunk_id": "pterolestes:enwiki:3",
    "lang": "en",
-   "quote": "First described in 2007 as a specimen of Velociraptor",
-   "quote_sha": "b78d481d60b0ea4f"
+   "quote": "In 2026, Alexander A. Ruebenstahl and colleagues, in a paper led by James G. Napoli, described Pterolestes fenex as a new genus and species of dromaeosaurid based on this specimen.",
+   "quote_sha": "826d9901ed05e677"
   },
   {
    "fact_id": "F003",
-   "statement": "Quill knobs on the ulna of Pterolestes provide the first direct evidence for pennaceous feathers in eudromaeosaurs.",
-   "category": "curiosities",
-   "chunk_id": "pterolestes:enwiki:2",
+   "statement": "The spacing of the six preserved knobs suggests there were eight additional knobs, for an estimated total of 14 quill knobs.",
+   "category": "paleobiology",
+   "chunk_id": "pterolestes:enwiki:3",
    "lang": "en",
-   "quote": "the quill knobs on the ulna (a forelimb bone) provided the first direct evidence for the presence of pennaceous feathers in eudromaeosaurs.",
-   "quote_sha": "08a83a35433dee84"
+   "quote": "the spacing of six preserved knobs indicates the presence of eight additional knobs, suggesting a total of 14 quill knobs",
+   "quote_sha": "4e808f79fab26d83"
+  },
+  {
+   "fact_id": "F004",
+   "statement": "The generic name combines the Greek words pterón meaning “feather or wing” and lēistḗs meaning “thief”.",
+   "category": "curiosities",
+   "chunk_id": "pterolestes:enwiki:3",
+   "lang": "en",
+   "quote": "The generic name is derived from Ancient Greek words πτερόν (pterón, \"feather\" or \"wing\") and λῃστής (lēistḗs, \"thief\").",
+   "quote_sha": "189e70efe7f6c59f"
+  },
+  {
+   "fact_id": "F005",
+   "statement": "The specific epithet fenex is based on the Goetic demon Phenex.",
+   "category": "curiosities",
+   "chunk_id": "pterolestes:enwiki:3",
+   "lang": "en",
+   "quote": "The specific name is based on the Goetic demon Phenex.",
+   "quote_sha": "36caac5546773fca"
   }
  ],
  "rejected": [
   {
-   "chunk_id": "pterolestes:table:1",
-   "statement": "Pterolestes is a newly named genus and species of dromaeosaurid theropod dinosaur from the Late Cretaceous of Mongolia.",
-   "category": "classification",
-   "quote": "Name: Pterolestes\nNovelty: Gen. et sp. nov\nAge: Late Cretaceous\nCountry: Mongolia\nNotes: A dromaeosaurid theropod.",
-   "reason": "quote not found verbatim in the source"
-  },
-  {
-   "chunk_id": "pterolestes:table:1",
-   "statement": "The generic name Pterolestes is preoccupied because it had already been used for a bird genus described by Sundevall in 1874.",
-   "category": "discovery",
-   "quote": "Status: Preoccupied\nNotes: The generic name is shared with Pterolestes Sundevall (1874).",
-   "reason": "quote not found verbatim in the source"
-  },
-  {
-   "chunk_id": "pterolestes:table:1",
-   "statement": "The type species of the genus is Pterolestes fenex and it was named by Ruebenstahl and colleagues in 2026.",
-   "category": "discovery",
-   "quote": "Authors: Ruebenstahl et al. in Napoli et al.\nSpecies: fenex\nAuthority: Ruebenstahl et al., 2026",
-   "reason": "quote not found verbatim in the source"
+   "chunk_id": "pterolestes:enwiki:2",
+   "statement": "Pterolestes is an extinct genus of dromaeosaurid theropod dinosaur known from the Late Cretaceous Djadokhta Formation of Mongolia.",
+   "category": "description",
+   "quote": "Pterolestes () is an extinct genus of dromaeosaurid theropod dinosaur known from the Late Cretaceous Djadokhta Formation of Mongolia.",
+   "reason": "statement copies the source wording: 'Pterolestes is an extinct genus of dromaeosaurid theropod'"
   },
   {
    "chunk_id": "pterolestes:enwiki:2",
-   "statement": "Pterolestes is known from a partial skull and skeleton recovered from the Djadokhta Formation of Mongolia.",
+   "statement": "The genus contains a single species, Pterolestes fenex, known from a partial skull and skeleton.",
    "category": "description",
-   "quote": "known from the Late Cretaceous Djadokhta Formation of Mongolia. ... known from a partial skull and skeleton.",
+   "quote": "The genus contains a single species, Pterolestes fenex, known from a partial skull and skeleton.",
+   "reason": "statement copies the source wording: 'The genus contains a single species Pterolestes fenex'"
+  },
+  {
+   "chunk_id": "pterolestes:enwiki:3",
+   "statement": "The defining specimen was originally described in 2007 as a Velociraptor ulna with accession number IGM 100/981, later corrected to MPC‑D 100/3503.",
+   "category": "discovery",
+   "quote": "In 2007, American paleontologists ... described a right ulna ... under the incorrect accession number IGM 100/981 ... The authors corrected the accession number as MPC-D 100/3503.",
    "reason": "quote not found verbatim in the source"
   },
   {
-   "chunk_id": "pterolestes:study:1",
-   "statement": "A 2026 study applied a new quantitative framework (PRION) to Velociraptor specimens and identified Pterolestes as a new genus among cryptic species.",
+   "chunk_id": "pterolestes:enwiki:3",
+   "statement": "The ulna bears six evenly spaced papillae that are comparable to quill knobs of extant birds such as the vulture genus Cathartes.",
    "category": "paleobiology",
-   "quote": "Our methodology ... includes three Velociraptor species and one new genus.",
+   "quote": "the six evenly spaced papillae (bump-shaped projections) on the ulna are comparable to quill knobs of extant birds such as the vulture genus Cathartes",
+   "reason": "statement copies the source wording: 'are comparable to quill knobs of extant birds'"
+  },
+  {
+   "chunk_id": "pterolestes:enwiki:3",
+   "statement": "These quill knobs provide the first direct evidence that dromaeosaurids possessed vaned feathers with flat, blade‑like surfaces.",
+   "category": "curiosities",
+   "quote": "This discovery represents the first direct evidence that dromaeosaurids possessed vaned feathers with flat, blade‑like surfaces.",
+   "reason": "quote not found verbatim in the source"
+  },
+  {
+   "chunk_id": "pterolestes:enwiki:4",
+   "statement": "Phylogenetic analyses recover Pterolestes either as an early‑diverging eudromaeosaur outside the main subfamilies or as a basal velociraptorine in an unresolved polytomy.",
+   "category": "classification",
+   "quote": "Pterolestes was recovered as either an early-diverging 'eudromaeosaur' ... or as a basal velociraptorine, in an unresolved polytomy",
    "reason": "quote not found verbatim in the source"
   },
   {
    "chunk_id": "pterolestes:study:1",
-   "statement": "The study suggests that the previously recognized species Velociraptor mongoliensis actually comprises a polyphyletic complex of multiple species.",
-   "category": "debate",
-   "quote": "Velociraptor mongoliensis , as currently understood, is a polyphyletic species complex that includes three Velociraptor species and one new genus.",
+   "statement": "Pterolestes is mentioned in the 2026 paper “Cryptic species in the dinosaur fossil record”, which introduced a quantitative framework for morphological species delimitation.",
+   "category": "discovery",
+   "quote": "Study title: Cryptic species in the dinosaur fossil record ... Year: 2026",
    "reason": "quote not found verbatim in the source"
   }
  ]

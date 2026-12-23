@@ -1,0 +1,71 @@
+{
+ "taxon": "Coturnicops storrsi",
+ "taxon_key": "coturnicops-storrsi",
+ "generator": "groq/openai/gpt-oss-120b",
+ "prompt_version": "extract-facts-v3",
+ "sources_hash": "082eb4538bcd6dbc",
+ "generated_at": "2026-12-23T14:03:39+00:00",
+ "citations": {
+  "coturnicops-storrsi:table:1": {
+   "source": "wikipedia_table",
+   "title": "2026 in archosaur paleontology (table of new taxa)",
+   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1392869660",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "coturnicops-storrsi:pbdb:1": {
+   "source": "pbdb",
+   "title": "Paleobiology Database: Coturnicops",
+   "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_no=39516",
+   "doi": null,
+   "license": "CC BY 4.0"
+  }
+ },
+ "facts": [
+  {
+   "fact_id": "F001",
+   "statement": "The species was named by Zelenkov and Bondarev.",
+   "category": "discovery",
+   "chunk_id": "coturnicops-storrsi:table:1",
+   "lang": "en",
+   "quote": "Authors: Zelenkov & Bondarev",
+   "quote_sha": "5b926543e3e60d62"
+  },
+  {
+   "fact_id": "F002",
+   "statement": "Coturnicops storrsi is considered a valid taxon.",
+   "category": "classification",
+   "chunk_id": "coturnicops-storrsi:table:1",
+   "lang": "en",
+   "quote": "Status: Valid",
+   "quote_sha": "d9aa877dd30593a3"
+  },
+  {
+   "fact_id": "F003",
+   "statement": "Fossils of Coturnicops storrsi come from the Pliocene of Omsk Oblast, Russia.",
+   "category": "time_and_habitat",
+   "chunk_id": "coturnicops-storrsi:table:1",
+   "lang": "en",
+   "quote": "Age: Pliocene\nCountry: Russia\nRegion: Omsk Oblast",
+   "quote_sha": "3a5618878b1a6171"
+  },
+  {
+   "fact_id": "F004",
+   "statement": "Coturnicops, the genus of Coturnicops storrsi, belongs to the family Rallidae within the class Aves.",
+   "category": "classification",
+   "chunk_id": "coturnicops-storrsi:pbdb:1",
+   "lang": "en",
+   "quote": "Parent group: Rallidae\nFamily: Rallidae\nClass: Aves",
+   "quote_sha": "398d0276d9886402"
+  }
+ ],
+ "rejected": [
+  {
+   "chunk_id": "coturnicops-storrsi:table:1",
+   "statement": "Coturnicops storrsi was described as a new species in 2026.",
+   "category": "discovery",
+   "quote": "Novelty: Sp. nov",
+   "reason": "numbers not in the quote: ['2026']"
+  }
+ ]
+}

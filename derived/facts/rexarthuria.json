@@ -1,15 +1,15 @@
 {
  "taxon": "Rexarthuria",
  "taxon_key": "rexarthuria",
- "generator": "ollama/paleo-qwen3.5-9b",
- "prompt_version": "extract-facts-v2",
- "sources_hash": "be96ed5a256de135",
- "generated_at": "2026-11-02T01:20:58+00:00",
+ "generator": "groq/openai/gpt-oss-120b",
+ "prompt_version": "extract-facts-v3",
+ "sources_hash": "d868afe53c782220",
+ "generated_at": "2026-12-24T14:09:29+00:00",
  "citations": {
   "rexarthuria:table:1": {
    "source": "wikipedia_table",
    "title": "2026 in archosaur paleontology (table of new taxa)",
-   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1383165113",
+   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1393093863",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
@@ -45,7 +45,25 @@
  "facts": [
   {
    "fact_id": "F001",
-   "statement": "Rexarthuria lived during the Early Cretaceous period, specifically the Valanginian age.",
+   "statement": "The genus is known from parts of a single humerus found in the early Cretaceous Valanginian of the upper Tunbridge Wells Sand Formation in England.",
+   "category": "discovery",
+   "chunk_id": "rexarthuria:enwiki:2",
+   "lang": "en",
+   "quote": "known from parts of a single humerus (upper arm bone) found in the early Cretaceous (Valanginian age) of the upper Tunbridge Wells Sand Formation in England",
+   "quote_sha": "870c95d9387c7139"
+  },
+  {
+   "fact_id": "F002",
+   "statement": "The type species is Rexarthuria cliftii, originally described by Mantell in 1844.",
+   "category": "classification",
+   "chunk_id": "rexarthuria:enwiki:1",
+   "lang": "en",
+   "quote": "species: cliftii authority: (Mantell, 1844)",
+   "quote_sha": "618d23b968432e41"
+  },
+  {
+   "fact_id": "F003",
+   "statement": "Rexarthuria lived during the Early Cretaceous Valanginian age.",
    "category": "time_and_habitat",
    "chunk_id": "rexarthuria:table:1",
    "lang": "en",
@@ -53,101 +71,103 @@
    "quote_sha": "cc343899f3758e59"
   },
   {
-   "fact_id": "F002",
-   "statement": "The type locality for Rexarthuria is the Tunbridge Wells Sand Formation.",
-   "category": "time_and_habitat",
-   "chunk_id": "rexarthuria:table:1",
-   "lang": "en",
-   "quote": "Type locality: Tunbridge Wells Sand Formation",
-   "quote_sha": "ce43e2b20b835c4f"
-  },
-  {
-   "fact_id": "F003",
-   "statement": "The fossil remains of Rexarthuria were found in the upper Tunbridge Wells Sand Formation in England.",
-   "category": "time_and_habitat",
-   "chunk_id": "rexarthuria:enwiki:2",
-   "lang": "en",
-   "quote": "found in the early Cretaceous (Valanginian age) of the upper Tunbridge Wells Sand Formation in England",
-   "quote_sha": "f5fea7dac034443e"
-  },
-  {
    "fact_id": "F004",
-   "statement": "Rexarthuria is a newly proposed genus and a new combination.",
-   "category": "classification",
-   "chunk_id": "rexarthuria:table:1",
-   "lang": "en",
-   "quote": "Novelty: Gen. et comb. nov",
-   "quote_sha": "f4acde133f388c96"
-  },
-  {
-   "fact_id": "F005",
-   "statement": "The only known species in the genus Rexarthuria is Rexarthuria cliftii.",
-   "category": "classification",
-   "chunk_id": "rexarthuria:enwiki:1",
-   "lang": "en",
-   "quote": "species: cliftii",
-   "quote_sha": "db55f03d62c7d896"
-  },
-  {
-   "fact_id": "F006",
-   "statement": "The species was originally placed in the genus Palaeornis, but that name was preoccupied by a bird.",
-   "category": "classification",
-   "chunk_id": "rexarthuria:enwiki:2",
-   "lang": "en",
-   "quote": "originally placed in the genus Palaeornis, which is preoccupied by a bird",
-   "quote_sha": "2119ea5610b0fd25"
-  },
-  {
-   "fact_id": "F007",
-   "statement": "The specific name 'cliftii' honors William Clift, who was the curator of the Hunterian Museum.",
+   "statement": "The specimen was first identified as a prehistoric bird by Gideon Mantell in 1837 and 1844.",
    "category": "discovery",
    "chunk_id": "rexarthuria:enwiki:3",
    "lang": "en",
-   "quote": "The specific name honours William Clift, the curator of the Hunterian Museum",
-   "quote_sha": "173de93ce8f81909"
+   "quote": "originally identified as a prehistoric bird by Gideon Mantell (1837, 1844)",
+   "quote_sha": "3c306635c5688281"
+  },
+  {
+   "fact_id": "F005",
+   "statement": "Christoph Gottfried Andreas Giebel in 1847 and Richard Owen in 1846 and 1859 recognized the specimen as a pterosaur, naming it Pterodactylus ornis and P. silvestris respectively.",
+   "category": "classification",
+   "chunk_id": "rexarthuria:enwiki:3",
+   "lang": "en",
+   "quote": "was recognized as a pterosaur by Christoph Gottfried Andreas Giebel (1847) and Richard Owen (1846, 1859), who named it Pterodactylus ornis and P. silvestris respectively",
+   "quote_sha": "102ae416178588d8"
+  },
+  {
+   "fact_id": "F006",
+   "statement": "Richard Lydekker in 1888 and Reginald Walter Hooley in 1914 tentatively referred the specimen to Ornithocheirus, though the holotype does not overlap with the Ornithocheirus type species.",
+   "category": "classification",
+   "chunk_id": "rexarthuria:enwiki:3",
+   "lang": "en",
+   "quote": "Richard Lydekker (1888) and Reginald Walter Hooley (1914) tentatively referred it to Ornithocheirus, although the holotype NHMUK 2353/2353a does not overlap with the holotype of the Ornithocheirus type species",
+   "quote_sha": "067a1d3ea282d390"
+  },
+  {
+   "fact_id": "F007",
+   "statement": "Peter Wellnhofer in 1978 placed the taxon in Ornithocheiridae incertae sedis.",
+   "category": "classification",
+   "chunk_id": "rexarthuria:enwiki:3",
+   "lang": "en",
+   "quote": "Peter Wellnhofer (1978) referred Palaeornis clifti to Ornithocheiridae incertae sedis",
+   "quote_sha": "c74d85c6882df079"
   },
   {
    "fact_id": "F008",
-   "statement": "In 2009, Witton and colleagues re-examined the specimen and classified it as a lonchodectid rather than an ornithocheirid.",
-   "category": "debate",
+   "statement": "Mark P. Witton and colleagues in 2009 re‑examined the type specimen and assigned it to Lonchodectidae based on humeral similarities.",
+   "category": "classification",
    "chunk_id": "rexarthuria:enwiki:3",
    "lang": "en",
-   "quote": "Mark P. Witton et al. (2009) re-examined the type specimen and realized that \"P.\" clifti is not an ornithocheirid, referring it to Lonchodectidae based on similarities to humeri assigned to Lonchodectes by Hooley (1914)",
-   "quote_sha": "05dbeda1dbee544b"
+   "quote": "Mark P. Witton et al. (2009) re-examined the type specimen and realized that \"P.\" clifti is not an ornithocheirid, referring it to Lonchodectidae",
+   "quote_sha": "c81c6e70a4197000"
   },
   {
    "fact_id": "F009",
-   "statement": "In 2025, Thomas and McDavid analyzed the taxon as a sister group to Tapejaridae.",
-   "category": "debate",
+   "statement": "Averianov in 2012 and 2014 considered the taxon an indeterminate Azhdarchoidea.",
+   "category": "classification",
+   "chunk_id": "rexarthuria:enwiki:3",
+   "lang": "en",
+   "quote": "Averianov (2012, 2014) referred the taxon to Azhdarchoidea indeterminate",
+   "quote_sha": "65db1955164f00dc"
+  },
+  {
+   "fact_id": "F010",
+   "statement": "Thomas and McDavid in 2025 recovered the species as a sister taxon of Tapejaridae.",
+   "category": "classification",
    "chunk_id": "rexarthuria:enwiki:3",
    "lang": "en",
    "quote": "In 2025, Thomas and McDavid recovered it as a sister taxon of Tapejaridae",
    "quote_sha": "c6f83ca7a9c3ac59"
   },
   {
-   "fact_id": "F010",
-   "statement": "Averianov referred the taxon to indeterminate Azhdarchoidea in his 2012 and 2014 assessments.",
-   "category": "debate",
+   "fact_id": "F011",
+   "statement": "The genus name Rexarthuria was proposed in 2026 by Thomas and McDavid as a replacement for the preoccupied name Palaeornis.",
+   "category": "discovery",
    "chunk_id": "rexarthuria:enwiki:3",
    "lang": "en",
-   "quote": "Averianov (2012, 2014) referred the taxon to Azhdarchoidea indeterminate in his re-assessment of Ornithostoma",
-   "quote_sha": "0c26895aab67a009"
+   "quote": "In 2026, Thomas and McDavid redescribed the holotype of \"P.\" cliftii and proposed Rexarthuria () as a replacement genus name",
+   "quote_sha": "b73f836bbd1a8f2e"
+  },
+  {
+   "fact_id": "F012",
+   "statement": "The specific epithet cliftii honors William Clift, the curator of the Hunterian Museum.",
+   "category": "curiosities",
+   "chunk_id": "rexarthuria:enwiki:3",
+   "lang": "en",
+   "quote": "The specific name honours William Clift, the curator of the Hunterian Museum",
+   "quote_sha": "173de93ce8f81909"
+  },
+  {
+   "fact_id": "F013",
+   "statement": "Rexarthuria is considered a valid taxon.",
+   "category": "classification",
+   "chunk_id": "rexarthuria:table:1",
+   "lang": "en",
+   "quote": "Status: Valid",
+   "quote_sha": "d9aa877dd30593a3"
   }
  ],
  "rejected": [
   {
    "chunk_id": "rexarthuria:enwiki:2",
-   "statement": "Rexarthuria is an extinct genus of azhdarchoid pterosaur known only from fragments of a single humerus.",
+   "statement": "Rexarthuria is an extinct genus of azhdarchoid pterosaur.",
    "category": "description",
-   "quote": "Rexarthuria is an extinct genus of azhdarchoid pterosaur known from parts of a single humerus (upper arm bone)",
+   "quote": "Rexarthuria is an extinct genus of azhdarchoid pterosaur",
    "reason": "statement copies the source wording: 'Rexarthuria is an extinct genus of azhdarchoid pterosaur'"
-  },
-  {
-   "chunk_id": "rexarthuria:table:1",
-   "statement": "The genus Rexarthuria was described by Thomas and McDavid in 2026.",
-   "category": "discovery",
-   "quote": "Authors: Thomas & McDavid",
-   "reason": "numbers not in the quote: ['2026']"
   }
  ]
 }

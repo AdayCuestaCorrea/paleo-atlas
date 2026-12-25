@@ -3,34 +3,41 @@
  "taxon_key": "guanganosaurus",
  "generator": "groq/openai/gpt-oss-120b",
  "prompt_version": "extract-facts-v3",
- "sources_hash": "53da89e30734bc6f",
- "generated_at": "2026-12-18T13:15:52+00:00",
+ "sources_hash": "c0fa9bca6bbc7ed5",
+ "generated_at": "2026-12-25T14:04:48+00:00",
  "citations": {
   "guanganosaurus:table:1": {
    "source": "wikipedia_table",
    "title": "2026 in archosaur paleontology (table of new taxa)",
-   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1392200649",
+   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1393257349",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
   "guanganosaurus:enwiki:1": {
    "source": "wikipedia_article",
    "title": "Guanganosaurus (taxobox)",
-   "url": "https://en.wikipedia.org/wiki/Guanganosaurus?oldid=1392213078",
+   "url": "https://en.wikipedia.org/wiki/Guanganosaurus?oldid=1393252811",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
   "guanganosaurus:enwiki:2": {
    "source": "wikipedia_article",
    "title": "Guanganosaurus (introduction)",
-   "url": "https://en.wikipedia.org/wiki/Guanganosaurus?oldid=1392213078",
+   "url": "https://en.wikipedia.org/wiki/Guanganosaurus?oldid=1393252811",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
   "guanganosaurus:enwiki:3": {
    "source": "wikipedia_article",
    "title": "Guanganosaurus (Discovery and naming)",
-   "url": "https://en.wikipedia.org/wiki/Guanganosaurus?oldid=1392213078",
+   "url": "https://en.wikipedia.org/wiki/Guanganosaurus?oldid=1393252811",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "guanganosaurus:enwiki:4": {
+   "source": "wikipedia_article",
+   "title": "Guanganosaurus (Classification)",
+   "url": "https://en.wikipedia.org/wiki/Guanganosaurus?oldid=1393252811",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
@@ -45,24 +52,15 @@
  "facts": [
   {
    "fact_id": "F001",
-   "statement": "Guanganosaurus is a valid genus of stegosaurid dinosaur.",
-   "category": "description",
-   "chunk_id": "guanganosaurus:table:1",
-   "lang": "en",
-   "quote": "Status: Valid",
-   "quote_sha": "d9aa877dd30593a3"
-  },
-  {
-   "fact_id": "F002",
    "statement": "The type species of the genus is Guanganosaurus dongi.",
    "category": "classification",
    "chunk_id": "guanganosaurus:table:1",
    "lang": "en",
-   "quote": "The type species is G. dongi.",
-   "quote_sha": "71e4c0675da0f5c1"
+   "quote": "Notes: A stegosaurid. The type species is G. dongi.",
+   "quote_sha": "d9cc5d3dbfa0a0a5"
   },
   {
-   "fact_id": "F003",
+   "fact_id": "F002",
    "statement": "Guanganosaurus lived during the Late Jurassic period.",
    "category": "time_and_habitat",
    "chunk_id": "guanganosaurus:table:1",
@@ -71,35 +69,44 @@
    "quote_sha": "dedb1fb0ca2a58d1"
   },
   {
-   "fact_id": "F004",
-   "statement": "Fossils of Guanganosaurus were recovered from the Shaximiao Formation in China.",
+   "fact_id": "F003",
+   "statement": "Its fossils were found in the Shaximiao Formation of China.",
    "category": "time_and_habitat",
    "chunk_id": "guanganosaurus:table:1",
    "lang": "en",
-   "quote": "Type locality: Shaximiao Formation",
-   "quote_sha": "666d9f92a5b852a6"
+   "quote": "Type locality: Shaximiao Formation\nCountry: China",
+   "quote_sha": "8048ddfd96c0f44d"
+  },
+  {
+   "fact_id": "F004",
+   "statement": "Guanganosaurus is an extinct stegosaurian dinosaur known from a single partial skeleton.",
+   "category": "description",
+   "chunk_id": "guanganosaurus:enwiki:2",
+   "lang": "en",
+   "quote": "The genus contains a single species, Guanganosaurus dongi, known from a single partial skeleton.",
+   "quote_sha": "302fd367a21d267d"
   },
   {
    "fact_id": "F005",
-   "statement": "The anatomy of Guanganosaurus is transitional between more basal and derived stegosaurs.",
-   "category": "curiosities",
-   "chunk_id": "guanganosaurus:enwiki:2",
-   "lang": "en",
-   "quote": "It has a 'transitional' anatomy between more basal and derived stegosaurs.",
-   "quote_sha": "8e826ef27a81d351"
-  },
-  {
-   "fact_id": "F006",
-   "statement": "The fossil site where Guanganosaurus was discovered was found in May 2019 by amateur fossil hunter Jifei Li along the east bank of the Luxi River in Qianfeng District, Guang'an, Sichuan Province, China.",
+   "statement": "The fossil site was discovered in May 2019 by amateur fossil hunter Li Jifei along the east bank of the Luxi River in the Qianfeng District of Guang'an, Sichuan Province, China.",
    "category": "discovery",
    "chunk_id": "guanganosaurus:enwiki:3",
    "lang": "en",
-   "quote": "In May 2019, amateur fossil hunter Jifei Li discovered a fossil site along the east bank of the Luxi River in the Qianfeng District of Guang'an in Sichuan Province, southwestern China.",
-   "quote_sha": "6946c66f739694bc"
+   "quote": "In May 2019, amateur fossil hunter Li Jifei discovered a fossil site along the east bank of the Luxi River in the Qianfeng District of Guang'an in Sichuan Province, southwestern China.",
+   "quote_sha": "1ff21279aa15b811"
+  },
+  {
+   "fact_id": "F006",
+   "statement": "The collected stegosaur skeleton includes four dorsal vertebrae, one caudal vertebra, and a sacrum fused to a partial pelvis.",
+   "category": "paleobiology",
+   "chunk_id": "guanganosaurus:enwiki:3",
+   "lang": "en",
+   "quote": "comprising four dorsal vertebrae, a caudal vertebra, and the sacrum fused to a partial pelvis.",
+   "quote_sha": "a994978f5211abb5"
   },
   {
    "fact_id": "F007",
-   "statement": "The holotype specimen TY 05978 is housed permanently in the Tianyan Museum.",
+   "statement": "The specimen is accessioned as TY 05978 and is housed permanently in the Tianyan Museum.",
    "category": "discovery",
    "chunk_id": "guanganosaurus:enwiki:3",
    "lang": "en",
@@ -108,60 +115,62 @@
   },
   {
    "fact_id": "F008",
-   "statement": "Guanganosaurus dongi was formally described as a new genus and species in 2026 by Xi Yao and colleagues.",
+   "statement": "In 2026 Xi Yao and colleagues formally described Guanganosaurus dongi as a new genus and species, designating TY 05978 as the holotype.",
    "category": "discovery",
    "chunk_id": "guanganosaurus:enwiki:3",
    "lang": "en",
-   "quote": "In 2026, Xi Yao and colleagues described Guanganosaurus dongi as a new genus and species of stegosaur based on these fossil remains",
-   "quote_sha": "83552765e69b0db0"
+   "quote": "In 2026, Xi Yao and colleagues described Guanganosaurus dongi as a new genus and species of stegosaur based on these fossil remains, designating TY 05978 as the holotype specimen.",
+   "quote_sha": "7b59f81a5a5b473a"
   },
   {
    "fact_id": "F009",
-   "statement": "The specific epithet dongi honors Zhiming Dong for his contributions to Chinese dinosaur research.",
-   "category": "classification",
+   "statement": "Two dorsal plates and two tail spikes were also recovered from the same quarry, but they cannot be confidently assigned to Guanganosaurus dongi.",
+   "category": "paleobiology",
    "chunk_id": "guanganosaurus:enwiki:3",
    "lang": "en",
-   "quote": "The specific name, dongi, honors Zhiming Dong and his contributions to the study of Chinese dinosaurs.",
-   "quote_sha": "4a375d18f08c37ab"
+   "quote": "Two dorsal plates and two tail spikes, all belonging to a stegosaur, were collected from the same quarry as the holotype.",
+   "quote_sha": "9cf52a9823433956"
   },
   {
    "fact_id": "F010",
-   "statement": "The description of Guanganosaurus was published in the Journal of Systematic Palaeontology in 2026.",
-   "category": "discovery",
-   "chunk_id": "guanganosaurus:study:1",
+   "statement": "Phylogenetic analysis places Guanganosaurus as the sister taxon of Chungkingosaurus, forming a basal branch of Stegosauridae.",
+   "category": "classification",
+   "chunk_id": "guanganosaurus:enwiki:4",
    "lang": "en",
-   "quote": "Journal: Journal of Systematic Palaeontology\nYear: 2026",
-   "quote_sha": "da8ae3194a76cc24"
+   "quote": "They recovered Guanganosaurus as the sister taxon of the contemporary Chungkingosaurus, with these taxa representing a basal branch of the stegosaur family Stegosauridae.",
+   "quote_sha": "99b34a325bcbc372"
+  },
+  {
+   "fact_id": "F011",
+   "statement": "The specific epithet dongi honors paleontologist Dong Zhiming for his contributions to Chinese dinosaur research.",
+   "category": "curiosities",
+   "chunk_id": "guanganosaurus:enwiki:3",
+   "lang": "en",
+   "quote": "The specific name, dongi, honors Dong Zhiming and his contributions to the study of Chinese dinosaurs.",
+   "quote_sha": "6d20ea2bacc83ef4"
   }
  ],
  "rejected": [
   {
-   "chunk_id": "guanganosaurus:enwiki:2",
-   "statement": "Guanganosaurus is known from a single partial skeleton found in the Late Jurassic Shaximiao Formation of China.",
-   "category": "paleobiology",
-   "quote": "Guanganosaurus ... is an extinct genus of stegosaurian dinosaur known from the Late Jurassic Shaximiao Formation of China. The genus contains a single species, Guanganosaurus dongi, known from a single partial skeleton.",
-   "reason": "quote not found verbatim in the source"
-  },
-  {
-   "chunk_id": "guanganosaurus:enwiki:3",
-   "statement": "The holotype specimen of Guanganosaurus dongi, catalogued as TY 05978, consists of four dorsal vertebrae, one caudal vertebra, and a sacrum fused to a partial pelvis.",
-   "category": "paleobiology",
-   "quote": "a fragmentary stegosaur skeleton, comprising four dorsal vertebrae, a caudal vertebra, and the sacrum fused to a partial pelvis.",
-   "reason": "numbers not in the quote: ['05978']"
-  },
-  {
-   "chunk_id": "guanganosaurus:enwiki:3",
-   "statement": "Two dorsal plates and two tail spikes were also collected from the same quarry, but they cannot be confidently assigned to Guanganosaurus dongi.",
-   "category": "curiosities",
-   "quote": "Two dorsal plates and two tail spikes, all belonging to a stegosaur, were collected from the same quarry as the holotype. However, ... they can not all be confidently referred to the same species.",
-   "reason": "quote not found verbatim in the source"
-  },
-  {
-   "chunk_id": "guanganosaurus:enwiki:3",
-   "statement": "The generic name Guanganosaurus combines a reference to its type locality with the Greek word for lizard.",
+   "chunk_id": "guanganosaurus:table:1",
+   "statement": "Guanganosaurus is a valid genus of stegosaurid dinosaur described by Yao et al. in 2026.",
    "category": "classification",
+   "quote": "Status: Valid\nAuthors: Yao et al.",
+   "reason": "numbers not in the quote: ['2026']"
+  },
+  {
+   "chunk_id": "guanganosaurus:enwiki:2",
+   "statement": "It possesses a transitional anatomy between more basal and derived stegosaurs.",
+   "category": "description",
+   "quote": "It has a 'transitional' anatomy between more basal and derived stegosaurs.",
+   "reason": "statement copies the source wording: 'a transitional anatomy between more basal and derived'"
+  },
+  {
+   "chunk_id": "guanganosaurus:enwiki:1",
+   "statement": "The generic name Guanganosaurus combines a reference to its type locality with the Greek word 'sauros' meaning lizard.",
+   "category": "curiosities",
    "quote": "The generic name, Guanganosaurus, combines a reference to the type locality with the Ancient Greek σαῦρος (saûros), meaning lizard.",
-   "reason": "statement copies the source wording: 'The generic name Guanganosaurus combines a reference to'"
+   "reason": "quote not found verbatim in the source"
   }
  ]
 }

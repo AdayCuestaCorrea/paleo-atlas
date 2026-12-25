@@ -3,34 +3,41 @@
  "taxon_key": "argovidraco",
  "generator": "groq/openai/gpt-oss-120b",
  "prompt_version": "extract-facts-v3",
- "sources_hash": "e92f76686fe0a347",
- "generated_at": "2026-12-18T13:03:38+00:00",
+ "sources_hash": "3198792991582600",
+ "generated_at": "2026-12-25T14:03:46+00:00",
  "citations": {
   "argovidraco:table:1": {
    "source": "wikipedia_table",
    "title": "2026 in archosaur paleontology (table of new taxa)",
-   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1392200649",
+   "url": "https://en.wikipedia.org/wiki/2026_in_archosaur_paleontology?oldid=1393257349",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
   "argovidraco:enwiki:1": {
    "source": "wikipedia_article",
    "title": "Argovidraco (taxobox)",
-   "url": "https://en.wikipedia.org/wiki/Argovidraco?oldid=1392211959",
+   "url": "https://en.wikipedia.org/wiki/Argovidraco?oldid=1392580055",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
   "argovidraco:enwiki:2": {
    "source": "wikipedia_article",
    "title": "Argovidraco (introduction)",
-   "url": "https://en.wikipedia.org/wiki/Argovidraco?oldid=1392211959",
+   "url": "https://en.wikipedia.org/wiki/Argovidraco?oldid=1392580055",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
   "argovidraco:enwiki:3": {
    "source": "wikipedia_article",
    "title": "Argovidraco (Discovery and naming)",
-   "url": "https://en.wikipedia.org/wiki/Argovidraco?oldid=1392211959",
+   "url": "https://en.wikipedia.org/wiki/Argovidraco?oldid=1392580055",
+   "doi": null,
+   "license": "CC BY-SA 4.0"
+  },
+  "argovidraco:enwiki:4": {
+   "source": "wikipedia_article",
+   "title": "Argovidraco (Classification)",
+   "url": "https://en.wikipedia.org/wiki/Argovidraco?oldid=1392580055",
    "doi": null,
    "license": "CC BY-SA 4.0"
   },
@@ -45,15 +52,6 @@
  "facts": [
   {
    "fact_id": "F001",
-   "statement": "The genus Argovidraco was established by Bestwick et al. in 2026.",
-   "category": "classification",
-   "chunk_id": "argovidraco:enwiki:1",
-   "lang": "en",
-   "quote": "parent_authority: Bestwick et al., 2026",
-   "quote_sha": "39d4781c1bb9b0bf"
-  },
-  {
-   "fact_id": "F002",
    "statement": "Argovidraco is an extinct early pterosaur belonging to the group Eudimorphodontoidea.",
    "category": "description",
    "chunk_id": "argovidraco:enwiki:2",
@@ -62,8 +60,17 @@
    "quote_sha": "19f659f573f4c9df"
   },
   {
+   "fact_id": "F002",
+   "statement": "The only known species of the genus is Argovidraco herterae.",
+   "category": "classification",
+   "chunk_id": "argovidraco:enwiki:2",
+   "lang": "en",
+   "quote": "The genus contains a single species, Argovidraco herterae",
+   "quote_sha": "5ca31d010dbcda51"
+  },
+  {
    "fact_id": "F003",
-   "statement": "Argovidraco lived during the Late Triassic Norian age in the Klettgau Formation of Switzerland.",
+   "statement": "Argovidraco lived during the Late Triassic Norian age in what is now Switzerland.",
    "category": "time_and_habitat",
    "chunk_id": "argovidraco:enwiki:2",
    "lang": "en",
@@ -72,7 +79,7 @@
   },
   {
    "fact_id": "F004",
-   "statement": "The Argovidraco fossils were recovered from the SMF 24.4 site at the Gruhalde clay pit in Frick, Aargau, Switzerland.",
+   "statement": "The fossils were recovered from the SMF 24.4 site in the Gruhalde clay pit at Frick, Aargau, Switzerland.",
    "category": "discovery",
    "chunk_id": "argovidraco:enwiki:3",
    "lang": "en",
@@ -81,16 +88,7 @@
   },
   {
    "fact_id": "F005",
-   "statement": "The specimen is curated in the Sauriermuseum Frick under accession number SMF 24.4.600.",
-   "category": "discovery",
-   "chunk_id": "argovidraco:enwiki:3",
-   "lang": "en",
-   "quote": "The specimen is housed in the Sauriermuseum Frick, where it is permanently accessioned as specimen SMF 24.4.600.",
-   "quote_sha": "1783fec3f7745437"
-  },
-  {
-   "fact_id": "F006",
-   "statement": "The generic name Argovidraco combines the Latin Argovi‑ (from Argovia, the historic name for Aargau) with draco meaning dragon.",
+   "statement": "The generic name Argovidraco combines the Latin Argovi‑ (referring to Argovia, the historic name of Aargau) with draco, meaning dragon.",
    "category": "curiosities",
    "chunk_id": "argovidraco:enwiki:3",
    "lang": "en",
@@ -98,7 +96,7 @@
    "quote_sha": "aae3af9463ba126f"
   },
   {
-   "fact_id": "F007",
+   "fact_id": "F006",
    "statement": "The specific epithet herterae honors photographer Stefanie Herter.",
    "category": "curiosities",
    "chunk_id": "argovidraco:enwiki:3",
@@ -107,8 +105,35 @@
    "quote_sha": "c38f91a26deffce0"
   },
   {
+   "fact_id": "F007",
+   "statement": "Phylogenetic analysis places Argovidraco as a basal eudimorphodontoid, diverging after Eudimorphodon.",
+   "category": "classification",
+   "chunk_id": "argovidraco:enwiki:4",
+   "lang": "en",
+   "quote": "Argovidraco was placed as a basal eudimorphodontoid, diverging after Eudimorphodon",
+   "quote_sha": "9770f2b4a507071d"
+  },
+  {
    "fact_id": "F008",
-   "statement": "Argovidraco's fossil range is confined to the Late Triassic.",
+   "statement": "Both Argovidraco and the contemporary Frickodactylus were recovered within the early‑diverging pterosaur clade Eudimorphodontoidea.",
+   "category": "classification",
+   "chunk_id": "argovidraco:enwiki:4",
+   "lang": "en",
+   "quote": "Both taxa were recovered within the early-diverging pterosaur clade Eudimorphodontoidea",
+   "quote_sha": "3b6c54edcddecbaa"
+  },
+  {
+   "fact_id": "F009",
+   "statement": "The authority for the genus Argovidraco and its species herterae is Bestwick et al., 2026.",
+   "category": "classification",
+   "chunk_id": "argovidraco:enwiki:1",
+   "lang": "en",
+   "quote": "parent_authority: Bestwick et al., 2026",
+   "quote_sha": "39d4781c1bb9b0bf"
+  },
+  {
+   "fact_id": "F010",
+   "statement": "The fossil range of Argovidraco is the Late Triassic.",
    "category": "time_and_habitat",
    "chunk_id": "argovidraco:enwiki:1",
    "lang": "en",
@@ -121,15 +146,15 @@
    "chunk_id": "argovidraco:table:1",
    "statement": "Argovidraco was named as a new genus and species in 2026 by Bestwick and colleagues.",
    "category": "discovery",
-   "quote": "Authors: Bestwick et al.\nAge: Late Triassic\nNotes: A eudimorphodontoid. The type species is A. herterae.",
-   "reason": "quote not found verbatim in the source"
+   "quote": "Novelty: Gen. et sp. nov",
+   "reason": "numbers not in the quote: ['2026']"
   },
   {
    "chunk_id": "argovidraco:enwiki:3",
-   "statement": "The holotype specimen SM 600 (catalogue SMF 24.4.600) consists of a fragmentary skull and skeleton, including rostrum, mandible, forelimb bones, pelvis, and parts of a hindlimb.",
-   "category": "discovery",
+   "statement": "The holotype specimen SM 24.4.600, housed in the Sauriermuseum Frick, consists of a fragmentary skull and skeleton including rostrum, mandible, forelimb, pelvis and part of a hindlimb.",
+   "category": "description",
    "quote": "It comprises a fragmentary skull and skeleton, including the rostrum and mandible, much of a forelimb (humerus, radius, ulna, carpals, and the first phalanx of the wing finger), the pelvis, and part of a hindlimb (femur and tibia-fibula).",
-   "reason": "numbers not in the quote: ['24.4600', '600']"
+   "reason": "numbers not in the quote: ['24.4600']"
   }
  ]
 }

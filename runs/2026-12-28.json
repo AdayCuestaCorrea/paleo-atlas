@@ -1,0 +1,136 @@
+[
+ {
+  "started_at": "2026-12-28T16:57:18Z",
+  "trigger": "schedule",
+  "changed": true,
+  "status": "failed",
+  "finished_at": "2026-12-28T17:21:19Z",
+  "steps": [
+   {
+    "name": "Set up job",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Run actions/checkout@v7.0.1",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Check out the data branch",
+    "conclusion": "success",
+    "seconds": 10
+   },
+   {
+    "name": "Run astral-sh/setup-uv@v10.3.3",
+    "conclusion": "success",
+    "seconds": 7
+   },
+   {
+    "name": "Install",
+    "conclusion": "success",
+    "seconds": 5
+   },
+   {
+    "name": "Anything new?",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Ingest and parse",
+    "conclusion": "success",
+    "seconds": 159
+   },
+   {
+    "name": "Facts and texts for pending species (Groq)",
+    "conclusion": "success",
+    "seconds": 1264
+   },
+   {
+    "name": "dbt build",
+    "conclusion": "in_progress",
+    "seconds": 18,
+    "partial": true
+   }
+  ],
+  "sources_changed": {
+   "commons/files": 3,
+   "commons/taxon_files": 1,
+   "crossref/works": 1,
+   "news/items": 5,
+   "pbdb/taxa": 36,
+   "wikipedia_articles/en": 2,
+   "wikipedia_articles/es": 1
+  },
+  "wikipedia_revisions": {
+   "2026_in_archosaur_paleontology": 1393710025,
+   "2026_in_paleoichthyology": 1392847228,
+   "2026_in_reptile_paleontology": 1393658863
+  },
+  "wikipedia_new_revisions": [
+   "2026_in_archosaur_paleontology",
+   "2026_in_reptile_paleontology"
+  ],
+  "summary": null,
+  "changes_since_previous": {},
+  "dbt": {
+   "counts": {
+    "fail": 1,
+    "pass": 174,
+    "skipped": 38,
+    "success": 77,
+    "warn": 5
+   },
+   "tests": {
+    "data": {
+     "fail": 1,
+     "pass": 166,
+     "skipped": 30,
+     "warn": 5
+    },
+    "unit": {
+     "pass": 8,
+     "skipped": 2
+    }
+   },
+   "issues": [
+    {
+     "status": "warn",
+     "node": "assert_catalog_homonyms",
+     "failures": 1
+    },
+    {
+     "status": "warn",
+     "node": "accepted_values_stg_wikipedia__new_taxa_status__valid__in_press__disputed__nomen_nudum__preprint__junior_synonym__unspecified",
+     "failures": 1
+    },
+    {
+     "status": "warn",
+     "node": "not_null_stg_wikipedia__new_taxa_primary_doi",
+     "failures": 5
+    },
+    {
+     "status": "warn",
+     "node": "not_null_stg_wikipedia__research_items_primary_doi",
+     "failures": 12
+    },
+    {
+     "status": "fail",
+     "node": "assert_pbdb_lag_under_limit",
+     "failures": 72
+    },
+    {
+     "status": "warn",
+     "node": "assert_pbdb_lag_warning",
+     "failures": 98
+    }
+   ]
+  },
+  "llm_tokens": {
+   "openai/gpt-oss-120b": {
+    "requests": 35,
+    "tokens": 101279
+   }
+  }
+ }
+]

@@ -161,7 +161,10 @@ def test_none_quote_does_not_fail(tmp_path):
         "Tyrannosaurus",
     )
     (direct_row,) = sizes.taxon_sizes([direct], tmp_path)
-    assert direct_row["main_fact_id"] == "F2" and direct_row["estimates"][0]["partial_remains"] is False
+    assert (
+        direct_row["main_fact_id"] == "F2"
+        and direct_row["estimates"][0]["partial_remains"] is False
+    )
 
 
 def test_svg_cleaning_keeps_the_drawing_only():

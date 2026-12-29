@@ -136,6 +136,34 @@ def test_old_estimates_are_listed_but_never_the_main_one(tmp_path):
     assert not row["only_old_estimates"]
 
 
+def test_none_quote_does_not_fail(tmp_path):
+    facts = {
+        "taxon": "Tyrannosaurus",
+        "taxon_key": "trex",
+        "citations": {},
+        "facts": [
+            {
+                "fact_id": "F1",
+                "statement": "Tyrannosaurus was about 12 meters long.",
+                "quote": None,
+                "chunk_id": "trex:enwiki:1",
+            }
+        ],
+    }
+    (tmp_path / "trex.json").write_text(json.dumps(facts))
+    cs = sizes.candidates(facts)
+    assert len(cs) == 1 and cs[0].quote == ""
+    (row,) = sizes.taxon_sizes(cs, tmp_path)
+    assert row["main_fact_id"] == "F1" and row["estimates"][0]["partial_remains"] is False
+    # Direct callers passing quote=None must also succeed.
+    direct = sizes.classify(
+        sizes.Candidate("trex", "F2", "Tyrannosaurus was about 12 meters long.", None, "c"),
+        "Tyrannosaurus",
+    )
+    (direct_row,) = sizes.taxon_sizes([direct], tmp_path)
+    assert direct_row["main_fact_id"] == "F2" and direct_row["estimates"][0]["partial_remains"] is False
+
+
 def test_svg_cleaning_keeps_the_drawing_only():
     raw = (
         b'<?xml version="1.0"?>\n<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"\n'

@@ -258,9 +258,10 @@ def classify(c: Candidate, taxon: str | None = None) -> Candidate:
 def candidates(facts_doc: dict[str, Any]) -> list[Candidate]:
     out = []
     for f in facts_doc.get("facts", []):
-        if LENGTH.search(f["statement"]):
+        statement = f.get("statement") or ""
+        if LENGTH.search(statement):
             c = Candidate(
-                facts_doc["taxon_key"], f["fact_id"], f["statement"], f["quote"], f["chunk_id"]
+                facts_doc["taxon_key"], f["fact_id"], statement, f.get("quote") or "", f["chunk_id"]
             )
             out.append(classify(c, facts_doc.get("taxon")))
     return out
@@ -432,8 +433,10 @@ def taxon_sizes(cands: list[Candidate], facts_dir: Path) -> list[dict[str, Any]]
                 "qualifier": r.qualifier, "method": c.reason, "statement": c.statement,
                 "quote": c.quote, "chunk_id": c.chunk_id, "source_title": src.get("title"),
                 "source_url": src.get("url"), "source_license": src.get("license"),
-                "partial_remains": bool(PARTIAL.search(c.statement) or PARTIAL.search(c.quote)),
-                "superseded": bool(SUPERSEDED.search(c.statement)),
+                "partial_remains": bool(
+                    PARTIAL.search(c.statement or "") or PARTIAL.search(c.quote or "")
+                ),
+                "superseded": bool(SUPERSEDED.search(c.statement or "")),
             })  # fmt: skip
         mids = [(e["min_m"] + e["max_m"]) / 2 for e in est]
         current = [i for i, e in enumerate(est) if not e["superseded"]] or list(range(len(est)))

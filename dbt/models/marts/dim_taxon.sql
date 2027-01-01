@@ -9,6 +9,7 @@ with history as (
 new_taxa as (
     select
         {{ taxon_key('taxon_name') }} as taxon_key,
+        page_title as wikipedia_year_page,
         wikipedia_article,
         novelty,
         status,
@@ -113,6 +114,7 @@ select
     c.occurrence_count,
     coalesce(n.wikipedia_article, w.en_title) as wikipedia_article,
     w.es_title as wikipedia_article_es,
+    n.wikipedia_year_page,
     w.wikidata_item,
     n.novelty,
     n.status,

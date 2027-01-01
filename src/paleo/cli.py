@@ -94,10 +94,18 @@ def check(year: Year = None) -> None:
 @ingest_app.command("wikipedia")
 def ingest_wikipedia(year: Year = None, refresh: Refresh = False) -> None:
     """Store the latest revision of each enabled yearly page; without ``--year``, also
-    the pages of past years (checked monthly; they only feed the history)."""
+    refresh previously tracked years in ``raw/wikipedia`` and fetch older years into
+    ``raw/wikipedia_past`` (checked monthly; they only feed the history)."""
+    paths = get_paths()
+    current = [page.title(_year(year)) for page in enabled_pages()]
+    titles = (
+        current
+        if year is not None
+        else list(dict.fromkeys([*wiki_ingest.stored_titles(paths.raw), *current]))
+    )
     with make_client() as client:
-        for page in enabled_pages():
-            result = wiki_ingest.ingest_page(client, page.title(_year(year)))
+        for title in titles:
+            result = wiki_ingest.ingest_page(client, title)
             state = "stored" if result.created else "already stored"
             typer.echo(f"{result.revision.title}: revision {result.revision.revid} {state}")
         if year is None:  # the past years, for the history (monthly; Phase 3 H4)
@@ -1516,9 +1524,14 @@ def parse_wikipedia(
     (e.g. after improving the parser).
     """
     paths = get_paths()
+    current = [page.title(_year(year)) for page in enabled_pages()]
+    titles = (
+        current
+        if year is not None
+        else list(dict.fromkeys([*wiki_ingest.stored_titles(paths.raw), *current]))
+    )
     found = False
-    for page in enabled_pages():
-        title = page.title(_year(year))
+    for title in titles:
         revids = wiki_ingest.stored_revids(title, paths.raw)
         if not revids:
             typer.echo(f"{title}: nothing stored yet (run `paleo ingest wikipedia`)", err=True)
@@ -1552,6 +1565,8 @@ def _parse_past(paths: Paths, force: bool) -> None:
     """Parse the latest stored revision of each past yearly page (history only)."""
     done = parsed_now = 0
     for title in wiki_ingest.past_titles(enabled_pages(), _year(None)):
+        if wiki_ingest.stored_revids(title, paths.raw, wiki_ingest.CURRENT):
+            continue
         revids = wiki_ingest.stored_revids(title, paths.raw, wiki_ingest.PAST)
         if not revids:
             continue

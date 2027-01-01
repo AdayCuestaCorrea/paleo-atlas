@@ -104,6 +104,63 @@ def test_past_pages_are_invisible_to_the_steps_of_the_year(tmp_path):
     assert latest_revision_dirs(tmp_path) == []  # what names, studies and texts read
 
 
+def test_tracked_years_survive_year_rollover_and_are_skipped_by_past(tmp_path, monkeypatch):
+    import json
+
+    from typer.testing import CliRunner
+
+    from paleo import cli
+
+    pages = [WikipediaPage("archosaurs", "{year} in archosaur paleontology", True, 2025)]
+    raw_root = tmp_path / "raw"
+
+    def write_raw(folder: str, title: str, revid: int) -> None:
+        path = wiki.page_dir(title, raw_root, folder) / f"{revid}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        record = {
+            "source": "wikipedia",
+            "title": title,
+            "pageid": 1,
+            "revid": revid,
+            "timestamp": "2026-12-31T00:00:00Z",
+            "wikitext": "== Birds ==",
+        }
+        path.write_text(json.dumps(record), encoding="utf-8")
+
+    # 2026 is already tracked in raw/wikipedia; 2025 lives only in wikipedia_past;
+    # 2026 was also copied into wikipedia_past (as happened on 2027-01-01).
+    write_raw(wiki.CURRENT, "2026 in archosaur paleontology", 100)
+    write_raw(wiki.CURRENT, "2027 in archosaur paleontology", 200)
+    write_raw(wiki.PAST, "2025 in archosaur paleontology", 50)
+    write_raw(wiki.PAST, "2026 in archosaur paleontology", 100)
+
+    assert wiki.stored_titles(raw_root) == [
+        "2026 in archosaur paleontology",
+        "2027 in archosaur paleontology",
+    ]
+
+    # ingest_past must skip 2026 because it is already tracked in raw/wikipedia.
+    asked: list[str] = []
+    with make_client(transport=httpx.MockTransport(wiki_handler(asked))) as client:
+        r = wiki.ingest_past(client, pages, 2027, raw_root=raw_root, today=dt.date(2027, 1, 1))
+    assert r.pages == 1
+    assert set(asked) == {"2025 in archosaur paleontology"}
+
+    # parse wikipedia without --year must parse both 2026 and 2027 into interim/wikipedia
+    # and skip 2026 when parsing interim/wikipedia_past.
+    monkeypatch.setenv("PALEO_DATA_DIR", str(tmp_path))
+    monkeypatch.setattr(cli, "enabled_pages", lambda: pages)
+    monkeypatch.setattr(cli, "_year", lambda y: 2027 if y is None else y)
+    result = CliRunner().invoke(cli.app, ["parse", "wikipedia"])
+    assert result.exit_code == 0, result.output
+    assert (tmp_path / "interim" / "wikipedia" / "2026_in_archosaur_paleontology" / "100").is_dir()
+    assert (tmp_path / "interim" / "wikipedia" / "2027_in_archosaur_paleontology" / "200").is_dir()
+    assert (
+        tmp_path / "interim" / "wikipedia_past" / "2025_in_archosaur_paleontology" / "50"
+    ).is_dir()
+    assert not (tmp_path / "interim" / "wikipedia_past" / "2026_in_archosaur_paleontology").exists()
+
+
 def event(year, origin="backfill", precision="year", **kw):
     return {"event_date": dt.date(year, 1, 1), "origin": origin, "date_precision": precision,
             "event_type": "synonymized", "taxon_key": "brontosaurus", **kw}  # fmt: skip

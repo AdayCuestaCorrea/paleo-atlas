@@ -103,6 +103,19 @@ def stored_revids(title: str, raw_root: Path | None = None, folder: str = CURREN
     return sorted(int(p.stem) for p in directory.glob("*.json") if p.stem.isdigit())
 
 
+def stored_titles(raw_root: Path | None = None, folder: str = CURRENT) -> list[str]:
+    """Page titles that have at least one stored revision in ``folder``."""
+    root = raw_root if raw_root is not None else get_paths().raw
+    base = root / folder
+    if not base.is_dir():
+        return []
+    titles = []
+    for directory in sorted(base.iterdir()):
+        if directory.is_dir() and any(p.stem.isdigit() for p in directory.glob("*.json")):
+            titles.append(directory.name.replace("_", " "))
+    return titles
+
+
 def has_new_revision(client: httpx.Client, title: str, raw_root: Path | None = None) -> bool:
     """True when Wikipedia has a revision we have not stored yet."""
     known = stored_revids(title, raw_root)
@@ -182,7 +195,7 @@ def ingest_past(
     today = today or dt.date.today()
     marker = _checked_path(root)
     checked: dict[str, str] = json.loads(marker.read_text()) if marker.exists() else {}
-    titles = past_titles(pages, year)
+    titles = [t for t in past_titles(pages, year) if not stored_revids(t, root, CURRENT)]
     fresh = missing = created = 0
     for title in titles:
         last = checked.get(title)

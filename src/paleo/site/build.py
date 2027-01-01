@@ -520,7 +520,8 @@ class SiteBuilder:
                           "size": self.drawable_size(key),
                           "basic_sources": basic_sources(
                               taxon, data.events.get(key, []),
-                              year_pages.get(taxon.get("taxonomic_block"), default_page),
+                              taxon.get("wikipedia_year_page")
+                              or year_pages.get(taxon.get("taxonomic_block"), default_page),
                               lang)})
                 )  # fmt: skip
             out.append(

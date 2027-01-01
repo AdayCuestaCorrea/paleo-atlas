@@ -1,0 +1,126 @@
+[
+ {
+  "started_at": "2027-01-01T15:09:42Z",
+  "trigger": "schedule",
+  "changed": true,
+  "status": "failed",
+  "finished_at": "2027-01-01T15:13:11Z",
+  "steps": [
+   {
+    "name": "Set up job",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Run actions/checkout@v7.0.1",
+    "conclusion": "success",
+    "seconds": 2
+   },
+   {
+    "name": "Check out the data branch",
+    "conclusion": "success",
+    "seconds": 7
+   },
+   {
+    "name": "Run astral-sh/setup-uv@v10.3.3",
+    "conclusion": "success",
+    "seconds": 9
+   },
+   {
+    "name": "Install",
+    "conclusion": "success",
+    "seconds": 7
+   },
+   {
+    "name": "Anything new?",
+    "conclusion": "success",
+    "seconds": 1
+   },
+   {
+    "name": "Ingest and parse",
+    "conclusion": "success",
+    "seconds": 148
+   },
+   {
+    "name": "Facts and texts for pending species (Groq)",
+    "conclusion": "success",
+    "seconds": 4
+   },
+   {
+    "name": "dbt build",
+    "conclusion": "failure",
+    "seconds": 54
+   }
+  ],
+  "sources_changed": {
+   "news/items": 1,
+   "pbdb/catalog": 12,
+   "pbdb/occurrences": 7,
+   "phylopic/nodes": 42,
+   "wikimedia/genus_articles": 11
+  },
+  "wikipedia_revisions": {
+   "2026_in_archosaur_paleontology": 1394060066,
+   "2026_in_paleoichthyology": 1394161108,
+   "2026_in_reptile_paleontology": 1394076270,
+   "2027_in_archosaur_paleontology": 1394383352,
+   "2027_in_paleoichthyology": 1394382112,
+   "2027_in_reptile_paleontology": 1394382082
+  },
+  "wikipedia_new_revisions": [
+   "2027_in_archosaur_paleontology",
+   "2027_in_paleoichthyology",
+   "2027_in_reptile_paleontology"
+  ],
+  "summary": null,
+  "changes_since_previous": {},
+  "dbt": {
+   "counts": {
+    "fail": 3,
+    "pass": 202,
+    "skipped": 7,
+    "success": 82,
+    "warn": 1
+   },
+   "tests": {
+    "data": {
+     "fail": 3,
+     "pass": 192,
+     "skipped": 6,
+     "warn": 1
+    },
+    "unit": {
+     "pass": 10
+    }
+   },
+   "issues": [
+    {
+     "status": "warn",
+     "node": "assert_catalog_homonyms",
+     "failures": 1
+    },
+    {
+     "status": "fail",
+     "node": "relationships_stg_narrative__fact_counts_taxon_key__taxon_key__ref_dim_taxon_",
+     "failures": 106
+    },
+    {
+     "status": "fail",
+     "node": "relationships_stg_narrative__facts_taxon_key__taxon_key__ref_dim_taxon_",
+     "failures": 1887
+    },
+    {
+     "status": "fail",
+     "node": "relationships_stg_narrative__texts_taxon_key__taxon_key__ref_dim_taxon_",
+     "failures": 212
+    }
+   ]
+  },
+  "llm_tokens": {
+   "openai/gpt-oss-120b": {
+    "requests": 1,
+    "tokens": 987
+   }
+  }
+ }
+]
